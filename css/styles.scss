@@ -33,3 +33,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	font-family: brodtekst;
 	src: url(font/McLaren/McLaren-Regular.ttf);
 }
+
+.body{
+	background-color: $background;
+}
