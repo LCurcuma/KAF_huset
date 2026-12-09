@@ -13,6 +13,11 @@ $custom-colors: (
 	"farve": $cyan-400,
 );
 
+$background: #FFDDD2;
+$black: #29100A;
+$orange: #FEC08C;
+$white: #FFECE6;
+
 $theme-colors: map-merge($theme-colors, $custom-colors);
 
 @import "bootstrapComponents";
