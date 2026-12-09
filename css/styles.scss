@@ -23,3 +23,13 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 @import "bootstrapComponents";
 
 // 5. Du kan lave styling her...
+
+@font-face{
+	font-family: Mochiy_Pop_One;
+	src: url(font/Mochiy_Pop_One/MochiyPopOne-Regular.ttf);
+}
+
+@font-face {
+	font-family: McLaren;
+	src: url(font/McLaren/McLaren-Regular.ttf);
+}
