@@ -1,0 +1,14 @@
+{
+  "name": "vendor_name/data",
+  "description": "description",
+  "minimum-stability": "stable",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "zhihn",
+      "email": "email@example.com"
+    }
+  ],
+  "require": {
+  }
+}
