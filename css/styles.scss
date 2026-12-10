@@ -26,14 +26,110 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 @font-face{
 	font-family: overskrift;
-	src: url(font/Mochiy_Pop_One/MochiyPopOne-Regular.ttf);
+	src: url(../font/Mochiy_Pop_One/MochiyPopOne-Regular.ttf);
 }
 
 @font-face {
 	font-family: brodtekst;
-	src: url(font/McLaren/McLaren-Regular.ttf);
+	src: url(../font/McLaren/McLaren-Regular.ttf);
 }
 
 .body{
 	background-color: $background;
+}
+
+.kurv_mobil{
+	height: 31px;
+}
+
+.kurv_container_mobil{
+	--bs-offcanvas-height: 100%;
+	background-color: $background;
+	padding: 0 2rem 50px;
+	clip-path: polygon(
+					0% 0%,
+					100% 0%,
+					100% 99%,
+    				98% 99.9%,
+					95% 98%,
+					93% 99.2%,
+					90% 99%,
+					87% 99.6%,
+					85% 98.9%,
+					83% 99.7%,
+					80% 99.1%,
+					77% 99.9%,
+					75% 99.3%,
+					73% 99.8%,
+					70% 99.5%,
+					67% 100%,
+					65% 99%,
+					63% 99.5%,
+					60% 99.2%,
+					57% 99.8%,
+					55% 99.5%,
+					53% 99.9%,
+					50% 99.2%,
+					47% 99.6%,
+					45% 99.3%,
+					43% 99.9%,
+					40% 99.5%,
+					37% 99.8%,
+					35% 99.6%,
+					33% 99.9%,
+					30% 99.4%,
+					27% 99.7%,
+					25% 99.1%,
+					23% 99.8%,
+					20% 99.3%,
+					17% 99.5%,
+					15% 99%,
+					13% 99.7%,
+					10% 99.5%,
+					7% 99.9%,
+					5% 99.3%,
+					3% 100%,
+					0% 99.9%
+	);
+}
+
+.kurv_h2{
+	margin-top: 50px;
+	margin-bottom: 10px;
+	font-family: overskrift;
+	font-size: 18px;
+	color: $black;
+}
+
+.alt_tekst{
+	font-family: overskrift;
+	color: $black;
+	font-size: 12px;
+}
+
+.betaling_knap{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	height: 40px;
+	width: 140px;
+	margin-left: auto;
+	background-color: $black;
+	border-radius: 15px;
+	font-family: brodtekst;
+	color: $background;
+}
+
+.betaling_tekst{
+	margin: 0;
+	font-size: 12px;
+}
+
+.logo_mobil{
+	height: 31px;
+}
+
+.burger_mobil{
+	height: 31px;
 }
