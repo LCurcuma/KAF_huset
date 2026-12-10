@@ -38,6 +38,37 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	background-color: $background;
 }
 
+//----kage-hero---//
+.kage-hero {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+
+	&-img {
+		display: block;
+		width: calc(100% + 4px);
+		max-width: none;
+		margin-left: -2px;
+		height: auto;
+		transform: scale(1.03);
+		transform-origin: center center;
+	}
+
+	h1 {
+		position: absolute;
+		z-index: 1;
+		left: 1.75rem;
+		bottom: 4rem;
+		margin: 0;
+		font-family: overskrift, sans-serif;
+		font-size: 30px;
+		font-weight: 500;
+		color: $background;
+		text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+	}
+}
+//----kage-hero---//
+
 //----footer---//
 .kaf-footer {
 	position: relative;

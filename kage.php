@@ -1,5 +1,4 @@
 <?php
-
 ?>
 
 <!DOCTYPE html>
@@ -19,7 +18,14 @@
 </head>
 
 <body class="body">
+
 <?php include('components/navbar.php');?>
+
+<div class="kage-hero">
+    <img src="img/hero/kage.png" alt="Kage" class="kage-hero-img">
+    <h1>Kage</h1>
+</div>
+
 <?php include __DIR__ . '/components/footer.php';?>
 
 
