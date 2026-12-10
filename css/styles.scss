@@ -186,6 +186,11 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	height: 31px;
 }
 
+.kurv_desktop{
+	height: 35px;
+	margin-left: 10px;
+}
+
 .mobile-navbar{
 	--mobile-navbar-height: 4.5rem;
 	height: var(--mobile-navbar-height);
@@ -306,4 +311,10 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	color: $black;
 	font-family: brodtekst;
 	font-size: 20px;
+}
+
+.nav_link{
+	color: $black;
+	font-family: brodtekst;
+	font-size: 18px;
 }
