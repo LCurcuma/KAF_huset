@@ -148,3 +148,18 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 #burgerDrawer{
 	top: var(--mobile-navbar-height);
 }
+
+.burger_mobil_list{
+	background-color: $background;
+	padding-left: 15%;
+	padding-top: 15%;
+	display: flex;
+	gap: 10px;
+	flex-direction: column;
+}
+
+.burger_link{
+	color: $black;
+	font-family: brodtekst;
+	font-size: 20px;
+}

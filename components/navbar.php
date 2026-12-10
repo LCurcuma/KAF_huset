@@ -18,8 +18,11 @@
             <img src="img/logo/logo_morke.png" class="logo_mobil"/>
         </a>
         <img src="img/ikoner/Menu.png" class="burger_mobil" data-bs-toggle="offcanvas" data-bs-target="#burgerDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation"/>
-        <div class="offcanvas offcanvas-end" tabindex="1" id="burgerDrawer" aria-labelledby="burgerDrawerLabel">
-
+        <div class="offcanvas offcanvas-end burger_mobil_list" tabindex="1" id="burgerDrawer" aria-labelledby="burgerDrawerLabel">
+            <a class="burger_link" href="index.php">Forside</a>
+            <a class="burger_link" href="kaffe.php">Kaffe</a>
+            <a class="burger_link" href="kage.php">Kage</a>
+            <a class="burger_link" href="om_os.php">Om os</a>
         </div>
     </div>
 </nav>
