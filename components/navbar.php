@@ -6,6 +6,7 @@
     <h2 class="kurv_h2">Kurv</h2>
 </div>
             <div class="offcanvas-body mb-5">
+                <?php include "card_cart.php"?>
                 <p class="alt_tekst">I alt: <?php ?>kr.</p>
                 <a href="betaling.php">
                     <div class="betaling_knap">
