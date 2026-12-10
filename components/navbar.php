@@ -1,4 +1,4 @@
-<nav class="d-lg-none navbar mx-3 pt-3">
+<nav class="d-lg-none navbar mobile-navbar mx-3 pt-3">
     <div class="container-fluid">
         <img src="img/ikoner/cart.png" class="kurv_mobil" alt="kurv ikon" data-bs-toggle="offcanvas" data-bs-target="#kurvDrawer" aria-controls="navbarDrawer" aria-label="Toggle shopping cart"/>
         <div class="offcanvas offcanvas-top kurv_container_mobil" tabindex="1" id="kurvDrawer" aria-labelledby="kurvDrawerLabel">

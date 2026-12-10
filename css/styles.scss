@@ -42,8 +42,14 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	height: 31px;
 }
 
+.mobile-navbar{
+	--mobile-navbar-height: 4.5rem;
+	height: var(--mobile-navbar-height);
+	position: relative;
+	z-index: 1046;
+}
+
 .kurv_container_mobil{
-	--bs-offcanvas-height: 100%;
 	background-color: $background;
 	padding: 0 2rem 50px;
 	clip-path: polygon(
@@ -93,8 +99,13 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	);
 }
 
+#kurvDrawer{
+	top: var(--mobile-navbar-height);
+	height: calc(100dvh - var(--mobile-navbar-height));
+}
+
 .kurv_h2{
-	margin-top: 50px;
+	margin-top: 15px;
 	margin-bottom: 10px;
 	font-family: overskrift;
 	font-size: 18px;
@@ -132,4 +143,8 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 .burger_mobil{
 	height: 31px;
+}
+
+#burgerDrawer{
+	top: var(--mobile-navbar-height);
 }
