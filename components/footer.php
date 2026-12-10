@@ -59,13 +59,13 @@ $tiktokIcon = $iconPath . 'tiktok.png';
             </section>
 
             <nav class="kaf-footer__social" aria-label="Sociale medier">
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <a href="https://www.facebook.com/profile.php?id=61595494290360" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <img src="<?= htmlspecialchars($fbIcon, ENT_QUOTES, 'UTF-8') ?>" alt="" class="kaf-footer__social-icon">
                 </a>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <a href="https://www.instagram.com/kafhuset/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                     <img src="<?= htmlspecialchars($igIcon, ENT_QUOTES, 'UTF-8') ?>" alt="" class="kaf-footer__social-icon">
                 </a>
-                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                <a href="https://www.tiktok.com/@kaf.huset" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
                     <img src="<?= htmlspecialchars($tiktokIcon, ENT_QUOTES, 'UTF-8') ?>" alt="" class="kaf-footer__social-icon">
                 </a>
             </nav>
