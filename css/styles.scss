@@ -24,6 +24,17 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 // 5. Du kan lave styling her...
 
+$grid-breakpoints: (
+				xs: 0,
+				sm: 576px,
+				md: 768px,
+				mg: 850px,
+				lg: 992px,
+				xl: 1200px,
+				xxl: 1400px,
+				xxxl: 1950px,
+);
+
 @font-face{
 	font-family: overskrift;
 	src: url(../font/Mochiy_Pop_One/MochiyPopOne-Regular.ttf);
