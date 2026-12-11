@@ -69,6 +69,44 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 //----kage-hero---//
 
+//----kage-search---//
+.kage-search {
+	padding: 2rem 1.75rem 1.75rem 1.75rem;
+
+	&__box {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding: 0.7rem 1rem;
+		border: 1.5px solid #29100a;
+		border-radius: 12px;
+		background-color: $white;
+	}
+
+	&__icon {
+		font-size: 20px;
+		line-height: 1;
+		flex-shrink: 0;
+		color: #6b5b56;
+	}
+
+	&__input {
+		width: 100%;
+		border: none;
+		outline: none;
+		background: transparent;
+		color: #29100a;
+		font-family: brodtekst, sans-serif;
+		font-size: 16px;
+		line-height: 1.3;
+
+		&::placeholder {
+			color: #7a6a65;
+		}
+	}
+}
+//----kage-search---//
+
 //----footer---//
 .kaf-footer {
 	position: relative;
