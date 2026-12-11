@@ -26,7 +26,8 @@ require "settings/init.php";
 <img src="img/hero/forside.png" class="hero_img"/>
 <div class="d-flex flex-column gap-5 hero_div">
     <div>
-        <h1 class="h1">Velkommen til <br/>KAF Huset</h1>
+        <h1 class="h1_mobile">Velkommen til <br/>KAF Huset</h1>
+        <h1 class="h1_desktop">Velkommen til KAF Huset</h1>
         <p class="hero_text">Et hyggeligt sted at mødes</p>
     </div>
     <div class="d-flex flex-row gap-3">

@@ -558,11 +558,31 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	margin-inline: 7%;
 }
 
-.h1{
+.h1_mobile{
 	font-family: overskrift;
 	color: $background;
 	font-size: 20px;
 	line-height: 35px;
+
+	@media(min-width: 768px){
+		display: none;
+		font-size: 28px;
+		line-height: 48px;
+	}
+}
+
+.h1_desktop{
+	display: none;
+	font-family: overskrift;
+	color: $background;
+	font-size: 20px;
+	line-height: 35px;
+
+	@media(min-width: 768px){
+		display: block;
+		font-size: 28px;
+		line-height: 48px;
+	}
 }
 
 .hero_text{
@@ -570,6 +590,10 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	color: $background;
 	font-size: 14px;
 	margin-top: 15px;
+
+	@media(min-width: 768px){
+		font-size: 18px;
+	}
 }
 
 .buy_button{
@@ -580,4 +604,10 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	padding: 10px 15px;
 	border-radius: 15px;
 	margin-top: -35px;
+
+	@media(min-width: 768px){
+		font-size: 16px;
+		padding: 15px 20px;
+		cursor: pointer;
+	}
 }
