@@ -387,7 +387,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 .kurv_container_mobil{
 	background-color: $background;
-	padding: 0 2rem 50px;
+	padding: 0 1rem 50px;
 	clip-path: polygon(
 					0% 0%,
 					100% 0%,
@@ -504,4 +504,37 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	color: $black;
 	font-family: brodtekst;
 	font-size: 18px;
+}
+
+.img_kaf{
+	height: 75px;
+}
+
+.name_coffee_cart{
+	color: $black;
+	font-family: overskrift;
+	font-size: 14px;
+}
+
+.coffe_cart_text{
+	color: $black;
+	font-family: brodtekst;
+	font-size: 12px;
+}
+
+.antal_coffee_cart{
+	color: $black;
+	font-family: overskrift;
+	font-size: 12px;
+}
+
+.antal_div{
+	background-color: $orange;
+	padding: 5px 15px;
+	border-radius: 10px;
+	font-family: brodtekst;
+}
+
+.img_trash{
+	height: 20px;
 }
