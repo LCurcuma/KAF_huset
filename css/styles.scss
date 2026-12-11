@@ -538,3 +538,46 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 .img_trash{
 	height: 20px;
 }
+
+.hero_img{
+	width: 100%;
+	height: 40vh;
+	object-fit: cover;
+	object-position: 35% 18%;
+
+	@media(min-width: 768px){
+		height: 55vh;
+	}
+}
+
+.hero_div{
+	width: auto;
+	position: relative;
+	top: -36vh;
+	left: 0;
+	margin-inline: 7%;
+}
+
+.h1{
+	font-family: overskrift;
+	color: $background;
+	font-size: 20px;
+	line-height: 35px;
+}
+
+.hero_text{
+	font-family: brodtekst;
+	color: $background;
+	font-size: 14px;
+	margin-top: 15px;
+}
+
+.buy_button{
+	background-color: $black;
+	color: $background;
+	font-family: overskrift;
+	font-size: 12px;
+	padding: 10px 15px;
+	border-radius: 15px;
+	margin-top: -35px;
+}

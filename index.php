@@ -23,6 +23,17 @@ require "settings/init.php";
 
 <body class="body">
 <?php include('components/navbar.php');?>
+<img src="img/hero/forside.png" class="hero_img"/>
+<div class="d-flex flex-column gap-5 hero_div">
+    <div>
+        <h1 class="h1">Velkommen til <br/>KAF Huset</h1>
+        <p class="hero_text">Et hyggeligt sted at mødes</p>
+    </div>
+    <div class="d-flex flex-row gap-3">
+        <div class="buy_button">Køb billet</div>
+        <div class="buy_button">Book bord</div>
+    </div>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
