@@ -1,14 +1,58 @@
-{
-  "name": "vendor_name/data",
-  "description": "description",
-  "minimum-stability": "stable",
-  "license": "proprietary",
-  "authors": [
-    {
-      "name": "zhihn",
-      "email": "email@example.com"
-    }
-  ],
-  "require": {
+[
+  {
+    "titel": "Pistaciesnurre",
+    "pris": "30 kr.",
+    "tekst": "Er du vild med pistacie? Så skal du prøve vores lækre pistaciesnurre! Den bløde dej er...",
+    "billede": "img/kage/pistacie.png",
+    "maanedens_kage": true
+  },
+  {
+    "titel": "Julekage",
+    "pris": "40 kr.",
+    "tekst": "Der er noget særligt ved julekager, der spreder hygge og julestemning. Nyd en....",
+    "billede": "img/kage/julekage.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Kanelsnurre",
+    "pris": "30 kr.",
+    "tekst": "Blød, lun kanelsnurre med sød kanelremonce - hygge i hver bid...",
+    "billede": "img/kage/kanel.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Mandelsmåkager",
+    "pris": "20 kr.",
+    "tekst": "Er du til den dejlige smag af mandler? Så er denne småkage lige noget til dig. Den...",
+    "billede": "img/kage/mandel.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Pina colada",
+    "pris": "20 kr.",
+    "tekst": "En lækker småkage med inspiration fra den klassiske piña colada. Den søde, tropiske...",
+    "billede": "img/kage/pina.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Brownie cookie",
+    "pris": "25 kr.",
+    "tekst": "En lækker, chewy cookie med intens chokoladesmag og en blød, brownieagtig midte...",
+    "billede": "img/kage/brownie.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Chokolade cookie",
+    "pris": "25 kr.",
+    "tekst": "En sprød og lækker cookie fyldt med chokolade – en klassiker for alle chokoladeelskere...",
+    "billede": "img/kage/choko.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Bolle med ost",
+    "pris": "20 kr.",
+    "tekst": "En lun og nybagt bolle med smør og lækker ost – enkel, frisk og fuld af hygge...",
+    "billede": "img/kage/bolle.png",
+    "maanedens_kage": false
   }
-}
+]
