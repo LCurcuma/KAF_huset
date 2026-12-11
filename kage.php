@@ -1,4 +1,14 @@
 <?php
+$jsonPath = __DIR__ . '/data/kage.json';
+$kager = [];
+
+if (file_exists($jsonPath)) {
+    $jsonData = file_get_contents($jsonPath);
+    $decoded = json_decode($jsonData, true);
+    if (is_array($decoded)) {
+        $kager = $decoded;
+    }
+}
 ?>
 
 <!DOCTYPE html>
@@ -37,43 +47,18 @@
     </div>
 </div>
 
-<!-- Produktkort -->
-<?php
-$jsonPath = __DIR__ . '/data/kage.json';
-$kager = [];
 
-if (file_exists($jsonPath)) {
-    $jsonData = file_get_contents($jsonPath);
-    $decoded = json_decode($jsonData, true);
-    if (is_array($decoded)) {
-        $kager = $decoded;
-    }
-}
-?>
+<!-- Mobil kort -->
+<section class="kage-cards d-lg-none" aria-label="Udvalg af kager">
+    <?php foreach ($kager as $index => $kort): ?>
+        <?php include __DIR__ . '/components/card.php'; ?>
+    <?php endforeach; ?>
+</section>
 
-<section class="kage-cards" aria-label="Udvalg af kager">
-    <?php foreach ($kager as $index => $kage): ?>
-        <article class="kage-card" data-index="<?= (int) $index ?>">
-            <div class="kage-card__img-wrap">
-                <img
-                        src="<?= htmlspecialchars($kage['billede'] ?? '', ENT_QUOTES, 'UTF-8') ?>"
-                        alt="<?= htmlspecialchars($kage['titel'] ?? '', ENT_QUOTES, 'UTF-8') ?>"
-                        class="kage-card__img"
-                >
-            </div>
-            <div class="kage-card__content">
-                <div class="kage-card__header">
-                    <h2 class="kage-card__title"><?= htmlspecialchars($kage['titel'] ?? '', ENT_QUOTES, 'UTF-8') ?></h2>
-                    <span class="kage-card__price"><?= htmlspecialchars($kage['pris'] ?? '', ENT_QUOTES, 'UTF-8') ?></span>
-                </div>
-                <p class="kage-card__text"><?= htmlspecialchars($kage['tekst'] ?? '', ENT_QUOTES, 'UTF-8') ?></p>
-                <button type="button" class="kage-card__btn">Mere</button>
-            </div>
-
-            <?php if (!empty($kage['maanedens_kage'])): ?>
-                <span class="kage-card__badge">Månedens<br>kage</span>
-            <?php endif; ?>
-        </article>
+<!-- Desktop kort -->
+<section class="produkt-grid d-none d-lg-grid" aria-label="Udvalg af kager på desktop">
+    <?php foreach ($kager as $index => $kort): ?>
+        <?php include __DIR__ . '/components/card-desktop.php'; ?>
     <?php endforeach; ?>
 </section>
 
