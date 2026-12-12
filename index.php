@@ -44,6 +44,26 @@ if (file_exists($jsonPathKaffePopup)) {
         $kaffePopup = array_slice($decodedKaffePopup, 0, 3);
     }
 }
+
+$jsonPathKage = __DIR__ . '/data/kage.json';
+$kage = [];
+
+if (file_exists($jsonPathKage)) {
+    $decodedKage = json_decode(file_get_contents($jsonPathKage), true);
+    if (is_array($decodedKage)) {
+        $kage = array_slice($decodedKage, 0, 3);
+    }
+}
+
+$jsonPathKagePopup = __DIR__ . '/data/popup-kage.json';
+$kagePopup = [];
+
+if (file_exists($jsonPathKagePopup)) {
+    $decodedKagePopup = json_decode(file_get_contents($jsonPathKagePopup), true);
+    if (is_array($decodedKagePopup)) {
+        $kagePopup = array_slice($decodedKagePopup, 0, 3);
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="da">
@@ -155,8 +175,47 @@ if (file_exists($jsonPathKaffePopup)) {
 
 </section>
 
+<section class="events-section mx-lg-5" aria-labelledby="kage-title">
+    <h2 class="kaffe-section__title" id="kage-title">Kage</h2>
+
+    <?php $popupSource = 'kage'; ?>
+    <?php if ($kage): ?>
+        <div id="kageCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Kage" data-bs-touch="true">
+            <div class="carousel-inner">
+                <?php foreach ($kage as $index => $kort): ?>
+                    <div class="carousel-item<?= $index === 0 ? ' active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $index + 1 ?> af <?= count($kage) ?>">
+                        <?php include __DIR__ . '/components/card.php'; ?>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+
+            <?php if (count($kage) > 1): ?>
+                <div class="carousel-indicators events-carousel__indicators">
+                    <?php foreach ($kage as $index => $kort): ?>
+                        <button
+                                type="button"
+                                data-bs-target="#kageCarousel"
+                                data-bs-slide-to="<?= $index ?>"
+                                class="<?= $index === 0 ? 'active' : '' ?>"
+                                aria-current="<?= $index === 0 ? 'true' : 'false' ?>"
+                                aria-label="Vis kage <?= $index + 1 ?>"
+                        ></button>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
+        </div>
+
+        <div id="kageDesktopCards" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Kage">
+            <?php foreach ($kage as $index => $kort): ?>
+                <?php include __DIR__ . '/components/card.php'; ?>
+            <?php endforeach; ?>
+        </div>
+    <?php endif; ?>
+
+</section>
+
 <?php
-$popupData = $eventsPopup[0] ?? $kaffePopup[0] ?? [];
+$popupData = $eventsPopup[0] ?? $kaffePopup[0] ?? $kagePopup[0] ?? [];
 if ($popupData) {
     include __DIR__ . '/components/popup.php';
 }
@@ -166,6 +225,7 @@ unset($popupData);
 <script>
     window.POPUP_ITEMS = <?= json_encode($eventsPopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
     window.POPUP_ITEMS_KAFFE = <?= json_encode($kaffePopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+    window.POPUP_ITEMS_KAGE = <?= json_encode($kagePopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

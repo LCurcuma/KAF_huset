@@ -11,7 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const itemsBySource = {
         default: Array.isArray(window.POPUP_ITEMS) ? window.POPUP_ITEMS : [],
         events: Array.isArray(window.POPUP_ITEMS) ? window.POPUP_ITEMS : [],
-        kaffe: Array.isArray(window.POPUP_ITEMS_KAFFE) ? window.POPUP_ITEMS_KAFFE : []
+        kaffe: Array.isArray(window.POPUP_ITEMS_KAFFE) ? window.POPUP_ITEMS_KAFFE : [],
+        kage: Array.isArray(window.POPUP_ITEMS_KAGE) ? window.POPUP_ITEMS_KAGE : []
     };
 
     function setPopupText(tekst) {
