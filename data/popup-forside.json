@@ -1,30 +1,31 @@
 [
   {
     "titel": "Late night åbente",
-    "pris": "",
+    "pris": "27 Nov. 2026",
     "billede": "img/event/event_1.png",
     "tekst": [
-      "Vi har åbent til late night i dag!! Kom og få en pause fra shopping i byens KAF..."
+      "Ja for dælen! Vi har åbent til late night i dag!! Kom og få en pause fra shopping i byens KAF Huset!!!! ♥♥♥"
     ]
   },
   {
     "titel": "Livet med diagnoser",
-    "pris": "",
+    "pris": "27 Nov. 2026",
     "billede": "img/event/event_2.png",
     "tekst": [
-      "Der er noget særligt ved julekager, der spreder hygge og julestemning.",
-      "Nyd en bid af julens søde fristelser, fyldt med dejlige smage, sprødhed og duften af hjemmebag.",
-      "Uanset om du er til klassiske julesmåkager eller lidt ekstra sødt til kaffen, er der noget, der gør ventetiden på jul endnu hyggeligere."
-    ]
+      "Foredrag om at finde glæden i hverdagen, og vend det svære til inspiration. Hvordan lærer man at se muligheder frem for begrænsninger og finde små lyspunkter, selv når livet byder på udfordringer?",
+      "Kom med til et nærværende og inspirerende foredrag, hvor vi sætter fokus på livet med diagnoser, personlige erfaringer og de tanker og følelser, der følger med. Her er der plads til refleksion, genkendelse og nye perspektiver på hverdagen.",
+      "Uanset om du selv lever med en diagnose, er pårørende eller blot ønsker at blive klogere på emnet, er du hjertelig velkommen. ✨"
+      ]
   },
   {
-    "titel": "Kanelsnurre",
-    "pris": "",
-    "billede": "img/kage/kanel.png",
+    "titel": "Murder Mystery",
+    "pris": "179 kr.",
+    "billede": "img/event/event_3.png",
     "tekst": [
-      "Blød, lun kanelsnurre med sød kanelremonce, hygge i hver bid.",
-      "Den lækre, bløde dej og den velduftende kanelremonce smelter sammen i en skøn kombination af sødme og krydderi.",
-      "Perfekt til en hyggelig stund med en god kop kaffe eller te."
+      "Beate er myrdet til fætter-kusine-festen, alle har et motiv, I må selv fange morderen...",
+      "Glæd dig til en aften fyldt med spænding, intriger, hemmeligheder og masser af grin! Du får din egen rolle og skal sammen med de andre deltagere finde rundt i familiens drama og afsløre, hvem der står bag mordet.",
+      "Kom alene eller tag en veninde med – alle er velkomne til en sjov aften med nye bekendtskaber, mystik og masser af drama!",
+      "Har du, hvad der skal til for at fange morderen? \uD83D\uDD0E❤\uFE0F Så kom den 17 November!"
     ]
   }
 ]
