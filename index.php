@@ -4,6 +4,16 @@
  */
 
 require "settings/init.php";
+
+$jsonPath = __DIR__ . '/data/forside.json';
+$events = [];
+
+if (file_exists($jsonPath)) {
+    $decodedEvents = json_decode(file_get_contents($jsonPath), true);
+    if (is_array($decodedEvents)) {
+        $events = array_slice($decodedEvents, 0, 3);
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="da">
@@ -35,6 +45,42 @@ require "settings/init.php";
         <div class="buy_button">Book bord</div>
     </div>
 </div>
+
+<section class="events-section mx-lg-5" aria-labelledby="events-title">
+    <h2 class="events-section__title" id="events-title">Events</h2>
+
+    <?php if ($events): ?>
+        <div id="eventsCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Events" data-bs-touch="true">
+            <div class="carousel-inner">
+                <?php foreach ($events as $index => $kort): ?>
+                    <div class="carousel-item<?= $index === 0 ? ' active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $index + 1 ?> af <?= count($events) ?>">
+                        <?php include __DIR__ . '/components/card.php'; ?>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+
+            <?php if (count($events) > 1): ?>
+                <div class="carousel-indicators events-carousel__indicators">
+                    <?php foreach ($events as $index => $kort): ?>
+                        <button
+                            type="button"
+                            data-bs-target="#eventsCarousel"
+                            data-bs-slide-to="<?= $index ?>"
+                            class="<?= $index === 0 ? 'active' : '' ?>"
+                            aria-current="<?= $index === 0 ? 'true' : 'false' ?>"
+                            aria-label="Vis event <?= $index + 1 ?>"
+                        ></button>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
+        </div>
+
+        <div id="eventsCarousel" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Events" data-bs-touch="true">
+                <?php foreach ($events as $index => $kort): ?>
+            <?php include __DIR__ . '/components/card.php'; ?>
+                <?php endforeach; ?>
+    <?php endif; ?>
+</section>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

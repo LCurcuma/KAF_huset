@@ -1,14 +1,23 @@
-{
-  "name": "vendor_name/data",
-  "description": "description",
-  "minimum-stability": "stable",
-  "license": "proprietary",
-  "authors": [
-    {
-      "name": "zhihn",
-      "email": "email@example.com"
-    }
-  ],
-  "require": {
+[
+  {
+    "titel": "Late night åbent",
+    "pris": "",
+    "tekst": "Vi har åbent til late night i dag!! Kom og få en pause fra shopping i byens KAF...",
+    "billede": "img/event/event_1.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Livet med diagnoser",
+    "pris": "",
+    "tekst": "Foredrag om at finde glæden i hverdagen, og vend det svære til inspiration...",
+    "billede": "img/event/event_2.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Murder \nMystery",
+    "pris": "",
+    "tekst": "Beate er myrdet til fætter-kusine-festen, alle har et motiv, I må selv fange morderen...",
+    "billede": "img/event/event_3.png",
+    "maanedens_kage": false
   }
-}
+  ]
