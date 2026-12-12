@@ -24,5 +24,5 @@ $kortIndex = isset($index) ? (int) $index : 0;
     <h2 class="produkt-kort-desktop__title"><?= $titel ?></h2>
     <p class="produkt-kort-desktop__text"><?= $tekst ?></p>
     <span class="produkt-kort-desktop__price"><?= $pris ?></span>
-    <button type="button" class="produkt-kort-desktop__btn">Mere</button>
+    <button type="button" class="produkt-kort-desktop__btn" data-popup-open data-index="<?= $kortIndex ?>">Mere</button>
 </article>

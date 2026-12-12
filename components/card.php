@@ -27,7 +27,7 @@ $badgeTekst = $erMaanedensKaffe ? 'Månedens<br>kaffe' : 'Månedens<br>kage';
             <span class="produkt-kort__price"><?= $pris ?></span>
         </div>
         <p class="produkt-kort__text"><?= $tekst ?></p>
-        <button type="button" class="produkt-kort__btn">Mere</button>
+        <button type="button" class="produkt-kort__btn" data-popup-open data-index="<?= $kortIndex ?>">Mere</button>
     </div>
 
     <?php if ($visMaanedens): ?>
