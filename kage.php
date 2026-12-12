@@ -9,8 +9,18 @@ if (file_exists($jsonPath)) {
         $kager = $decoded;
     }
 }
-?>
 
+$popupJsonPath = __DIR__ . '/data/popup-kage.json';
+$popupItems = [];
+
+if (file_exists($popupJsonPath)) {
+    $popupRaw = file_get_contents($popupJsonPath);
+    $popupDecoded = json_decode($popupRaw, true);
+    if (is_array($popupDecoded)) {
+        $popupItems = $popupDecoded;
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="da">
 <head>
@@ -47,7 +57,6 @@ if (file_exists($jsonPath)) {
     </div>
 </div>
 
-
 <!-- Mobil kort -->
 <section class="kage-cards d-lg-none" aria-label="Udvalg af kager">
     <?php foreach ($kager as $index => $kort): ?>
@@ -62,9 +71,14 @@ if (file_exists($jsonPath)) {
     <?php endforeach; ?>
 </section>
 
+<?php include __DIR__ . '/components/popup.php'; ?>
+
 <?php include __DIR__ . '/components/footer.php';?>
 
-
+<script>
+    window.POPUP_ITEMS = <?= json_encode($popupItems, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+</script>
+<script src="func/kage-kaffe-popup.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
