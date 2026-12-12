@@ -24,6 +24,26 @@ if (file_exists($jsonPath2)) {
         $eventsPopup = array_slice($decodedEventsPopup, 0, 3);
     }
 }
+
+$jsonPathKaffe = __DIR__ . '/data/kaffe.json';
+$kaffe = [];
+
+if (file_exists($jsonPathKaffe)) {
+    $decodedKaffe = json_decode(file_get_contents($jsonPathKaffe), true);
+    if (is_array($decodedKaffe)) {
+        $kaffe = array_slice($decodedKaffe, 0, 3);
+    }
+}
+
+$jsonPathKaffePopup = __DIR__ . '/data/popup-kaffe.json';
+$kaffePopup = [];
+
+if (file_exists($jsonPathKaffePopup)) {
+    $decodedKaffePopup = json_decode(file_get_contents($jsonPathKaffePopup), true);
+    if (is_array($decodedKaffePopup)) {
+        $kaffePopup = array_slice($decodedKaffePopup, 0, 3);
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="da">
@@ -60,6 +80,7 @@ if (file_exists($jsonPath2)) {
 <section class="events-section mx-lg-5" aria-labelledby="events-title">
     <h2 class="events-section__title" id="events-title">Events</h2>
 
+    <?php $popupSource = 'events'; ?>
     <?php if ($events): ?>
         <div id="eventsCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Events" data-bs-touch="true">
             <div class="carousel-inner">
@@ -93,17 +114,58 @@ if (file_exists($jsonPath2)) {
         </div>
     <?php endif; ?>
 
-    <?php if ($eventsPopup): ?>
-        <?php
-        $popupData = $eventsPopup[0];
-        include __DIR__ . '/components/popup.php';
-        unset($popupData);
-        ?>
-    <?php endif; ?>
 </section>
+
+<section class="events-section mx-lg-5" aria-labelledby="kaffe-title">
+    <h2 class="kaffe-section__title" id="kaffe-title">Kaffe</h2>
+
+    <?php $popupSource = 'kaffe'; ?>
+    <?php if ($kaffe): ?>
+        <div id="kaffeCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Kaffe" data-bs-touch="true">
+            <div class="carousel-inner">
+                <?php foreach ($kaffe as $index => $kort): ?>
+                    <div class="carousel-item<?= $index === 0 ? ' active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $index + 1 ?> af <?= count($kaffe) ?>">
+                        <?php include __DIR__ . '/components/card.php'; ?>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+
+            <?php if (count($kaffe) > 1): ?>
+                <div class="carousel-indicators events-carousel__indicators">
+                    <?php foreach ($kaffe as $index => $kort): ?>
+                        <button
+                                type="button"
+                                data-bs-target="#kaffeCarousel"
+                                data-bs-slide-to="<?= $index ?>"
+                                class="<?= $index === 0 ? 'active' : '' ?>"
+                                aria-current="<?= $index === 0 ? 'true' : 'false' ?>"
+                                aria-label="Vis kaffe <?= $index + 1 ?>"
+                        ></button>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
+        </div>
+
+        <div id="kaffeDesktopCards" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Kaffe">
+            <?php foreach ($kaffe as $index => $kort): ?>
+                <?php include __DIR__ . '/components/card.php'; ?>
+            <?php endforeach; ?>
+        </div>
+    <?php endif; ?>
+
+</section>
+
+<?php
+$popupData = $eventsPopup[0] ?? $kaffePopup[0] ?? [];
+if ($popupData) {
+    include __DIR__ . '/components/popup.php';
+}
+unset($popupData);
+?>
 
 <script>
     window.POPUP_ITEMS = <?= json_encode($eventsPopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+    window.POPUP_ITEMS_KAFFE = <?= json_encode($kaffePopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

@@ -1,14 +1,23 @@
-{
-  "name": "vendor_name/data",
-  "description": "description",
-  "minimum-stability": "stable",
-  "license": "proprietary",
-  "authors": [
-    {
-      "name": "zhihn",
-      "email": "email@example.com"
-    }
-  ],
-  "require": {
+[
+  {
+    "titel": "Kafchino",
+    "pris": "45 kr.",
+    "tekst": "Kafchino kombinerer den fyldige smag af espresso med blød, varm mælk og et lækkert...",
+    "billede": "img/kaffe/kafchino.png",
+    "maanedens_kage": true
+  },
+  {
+    "titel": "Varm kakao",
+    "pris": "49 kr.",
+    "tekst": "Når du trænger til noget varmt og lækkert, er en kop varm kakao lige sagen. Nyd den...",
+    "billede": "img/kaffe/kakao.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Kaf’ latte",
+    "pris": "45 kr.",
+    "tekst": "En cremet og lækker latte med friskbrygget espresso og silkeblød mælk...",
+    "billede": "img/kaffe/latte.png",
+    "maanedens_kage": false
   }
-}
+]

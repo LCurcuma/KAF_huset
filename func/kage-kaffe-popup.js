@@ -8,7 +8,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const popupText = document.getElementById('produktPopupText');
     const popupAntal = document.getElementById('produktPopupAntal');
     const popupForm = document.getElementById('produktPopupForm');
-    const items = Array.isArray(window.POPUP_ITEMS) ? window.POPUP_ITEMS : [];
+    const itemsBySource = {
+        default: Array.isArray(window.POPUP_ITEMS) ? window.POPUP_ITEMS : [],
+        events: Array.isArray(window.POPUP_ITEMS) ? window.POPUP_ITEMS : [],
+        kaffe: Array.isArray(window.POPUP_ITEMS_KAFFE) ? window.POPUP_ITEMS_KAFFE : []
+    };
 
     function setPopupText(tekst) {
         if (!popupText) return;
@@ -29,7 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    function openPopup(index) {
+    function openPopup(index, source) {
+        const items = itemsBySource[source] || itemsBySource.default;
         const item = items[index] || {};
         const titel = item.titel || '';
         const pris = item.pris || '';
@@ -69,7 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const card = openBtn.closest('[data-index]');
             const rawIndex = openBtn.dataset.index ?? card?.dataset.index ?? '0';
             const index = Number.parseInt(rawIndex, 10);
-            openPopup(Number.isNaN(index) ? 0 : index);
+            const source = openBtn.dataset.popupSource || 'default';
+            openPopup(Number.isNaN(index) ? 0 : index, source);
             return;
         }
 
