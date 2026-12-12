@@ -1,0 +1,30 @@
+[
+  {
+    "titel": "Late night åbente",
+    "pris": "",
+    "billede": "img/event/event_1.png",
+    "tekst": [
+      "Vi har åbent til late night i dag!! Kom og få en pause fra shopping i byens KAF..."
+    ]
+  },
+  {
+    "titel": "Livet med diagnoser",
+    "pris": "",
+    "billede": "img/event/event_2.png",
+    "tekst": [
+      "Der er noget særligt ved julekager, der spreder hygge og julestemning.",
+      "Nyd en bid af julens søde fristelser, fyldt med dejlige smage, sprødhed og duften af hjemmebag.",
+      "Uanset om du er til klassiske julesmåkager eller lidt ekstra sødt til kaffen, er der noget, der gør ventetiden på jul endnu hyggeligere."
+    ]
+  },
+  {
+    "titel": "Kanelsnurre",
+    "pris": "",
+    "billede": "img/kage/kanel.png",
+    "tekst": [
+      "Blød, lun kanelsnurre med sød kanelremonce, hygge i hver bid.",
+      "Den lækre, bløde dej og den velduftende kanelremonce smelter sammen i en skøn kombination af sødme og krydderi.",
+      "Perfekt til en hyggelig stund med en god kop kaffe eller te."
+    ]
+  }
+]

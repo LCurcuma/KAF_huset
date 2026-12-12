@@ -14,6 +14,16 @@ if (file_exists($jsonPath)) {
         $events = array_slice($decodedEvents, 0, 3);
     }
 }
+
+$jsonPath2 = __DIR__ . '/data/popup-forside.json';
+$eventsPopup = [];
+
+if (file_exists($jsonPath2)) {
+    $decodedEventsPopup = json_decode(file_get_contents($jsonPath2), true);
+    if (is_array($decodedEventsPopup)) {
+        $eventsPopup = array_slice($decodedEventsPopup, 0, 3);
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="da">
@@ -26,6 +36,7 @@ if (file_exists($jsonPath)) {
     <meta name="author" content="Udgiver">
     <meta name="copyright" content="Information om copyright">
     
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link href="css/styles.css" rel="stylesheet" type="text/css">
     
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -75,13 +86,26 @@ if (file_exists($jsonPath)) {
             <?php endif; ?>
         </div>
 
-        <div id="eventsCarousel" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Events" data-bs-touch="true">
+        <div id="eventsDesktopCards" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Events">
                 <?php foreach ($events as $index => $kort): ?>
             <?php include __DIR__ . '/components/card.php'; ?>
                 <?php endforeach; ?>
+        </div>
+    <?php endif; ?>
+
+    <?php if ($eventsPopup): ?>
+        <?php
+        $popupData = $eventsPopup[0];
+        include __DIR__ . '/components/popup.php';
+        unset($popupData);
+        ?>
     <?php endif; ?>
 </section>
 
+<script>
+    window.POPUP_ITEMS = <?= json_encode($eventsPopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+</script>
+<script src="func/kage-kaffe-popup.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
