@@ -19,5 +19,68 @@
     "tekst": "En cremet og lækker latte med friskbrygget espresso og silkeblød mælk...",
     "billede": "img/kaffe/latte.png",
     "maanedens_kage": false
+  },
+  {
+    "titel": "Bar Kaf",
+    "pris": "40 kr.",
+    "tekst": "Trænger du til en god kop kaffe? Vores bar kaf er perfekt til en lille pause i hverdagen...",
+    "billede": "img/kaffe/bar_kaf.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Lil Stærk",
+    "pris": "40 kr.",
+    "tekst": "Til dig, der genre vil have kaffen stærk og serveret i en lille kop. Lil stærk er perfekt, når...",
+    "billede": "img/kaffe/lil_stærk.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Bjarnen",
+    "pris": "40 kr.",
+    "tekst": "En kraftig Long Dark med en intens, mørk smag og masser af karakter...",
+    "billede": "img/kaffe/bjarnes.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Macchiato",
+    "pris": "40 kr.",
+    "tekst": "En fyldig espresso med et strejf af varm, cremet mælk og et let lag mælkeskum...",
+    "billede": "img/kaffe/macchiato.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Americano",
+    "pris": "40 kr.",
+    "tekst": "En klassisk espresso fortyndet med varmt vand, der giver en rund og fyldig kaffesmag.",
+    "billede": "img/kaffe/americano.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Espresso",
+    "pris": "45 kr.",
+    "tekst": "Intensiv og aromatisk espresso med fyldig smag – en lille kop... ",
+    "billede": "img/kaffe/Espresso.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Iskaffe",
+    "pris": "45 kr.",
+    "tekst": "Kold og forfriskende kaffe med espresso, mælk og isterninger – perfekt til en varm dag...",
+    "billede": "img/kaffe/iskaffe.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Frappe",
+    "pris": "49 kr.",
+    "tekst": "En cremet og iskold kaffedrik med blød konsistens og lækker kaffesmag...",
+    "billede": "img/kaffe/frappe.png",
+    "maanedens_kage": false
+  },
+  {
+    "titel": "Te",
+    "pris": "25 kr.",
+    "tekst": "Vælg mellem forskellige teer med delikate aromaer og en dejlig varm kop fuld af smag...",
+    "billede": "img/kaffe/te.png",
+    "maanedens_kage": false
   }
 ]
