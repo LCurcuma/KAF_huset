@@ -239,6 +239,162 @@ $grid-breakpoints: (
 }
 //----kage-cards---//
 
+//----popup kage og kaffe---//
+
+.produkt-popup {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 1060;
+
+	&.is-open {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 1.25rem;
+	}
+
+	&__backdrop {
+		position: fixed;
+		inset: 0;
+		background-color: rgba(41, 16, 10, 0.55);
+	}
+
+	&__dialog {
+		position: relative;
+		z-index: 1;
+		width: 100%;
+		max-width: 350px;
+		min-height: 520px;
+		max-height: 92dvh;
+		overflow-y: auto;
+		background-color: $background;
+		color: $black;
+		border-radius: 20px;
+		padding: 1.75rem 1.35rem 1.75rem;
+	}
+
+	&__close {
+		position: absolute;
+		top: 0.9rem;
+		right: 0.9rem;
+		left: auto;
+		bottom: auto;
+		z-index: 3;
+		background: transparent;
+		border: none;
+		padding: 0.25rem;
+		color: $black;
+		font-size: 1.1rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+
+	&__img-wrap {
+		width: 120px;
+		height: 120px;
+		margin: 0 auto 1.25rem;
+		border-radius: 50%;
+		overflow: hidden;
+	}
+
+	&__img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		border-radius: 50%;
+	}
+
+	&__body {
+		padding: 0;
+	}
+
+	&__header {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.75rem;
+		margin-bottom: 0.9rem;
+	}
+
+	&__title {
+		margin: 0;
+		font-family: overskrift, sans-serif;
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 1.25;
+		color: $black;
+	}
+
+	&__price {
+		flex-shrink: 0;
+		font-family: overskrift, sans-serif;
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 1.25;
+		color: $black;
+	}
+
+	&__text {
+		font-family: brodtekst, sans-serif;
+		font-size: 12px;
+		line-height: 24px;
+		color: $black;
+
+		p {
+			margin: 0 0 1rem;
+
+			&:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+
+	&__form {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.9rem;
+		margin-top: 1.5rem;
+	}
+
+	&__input {
+		width: 100%;
+		max-width: 220px;
+		text-align: left;
+		background-color: $white;
+		color: $black;
+		border: 1px solid $black;
+		border-radius: 10px;
+		padding: 0.45rem 0.65rem;
+		font-family: brodtekst, sans-serif;
+		font-size: 11px;
+		line-height: 1.2;
+
+
+		&::placeholder {
+			color: $black;
+			opacity: 0.75;
+		}
+	}
+
+	&__submit {
+		background-color: $black;
+		color: $white;
+		border: none;
+		border-radius: 10px;
+		padding: 0.45rem 1.35rem;
+		font-family: overskrift, sans-serif;
+		font-size: 12px;
+		font-weight: 400;
+		line-height: 1.2;
+		cursor: pointer;
+	}
+}
+
+//----popup kage og kaffe---//
+
 .events-section {
 	padding: 0 0 2.5rem;
 	color: $black;
@@ -383,6 +539,7 @@ $grid-breakpoints: (
 //----produkt-kort-desktop---//
 
 //----produkt-grid---//
+
 .produkt-grid {
 	display: grid;
 	grid-template-columns: repeat(4, minmax(0, 1fr));
