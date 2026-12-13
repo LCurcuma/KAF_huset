@@ -22,8 +22,23 @@
 <?php include('components/navbar.php');?>
 
 <!-- Hero -->
-<div class="om-os-hero">
+<div class="om-os-hero d-block d-md-none">
     <img src="img/hero/om_os.png" alt="KAF Huset" class="om-os-hero__img">
+
+    <div class="om-os-hero__content">
+        <h1 class="om-os-hero__title">Om os</h1>
+        <p class="om-os-hero__subtitle">Velkommen til KAF Huset</p>
+
+        <div class="om-os-hero__divider" aria-hidden="true">
+            <span class="om-os-hero__line"></span>
+            <img src="img/ikoner/Heart.png" alt="" class="om-os-hero__heart">
+            <span class="om-os-hero__line"></span>
+        </div>
+    </div>
+</div>
+
+<div class="om-os-hero d-none d-md-block">
+    <img src="img/hero/om_os_desktop.png" alt="KAF Huset" class="om-os-hero__img">
 
     <div class="om-os-hero__content">
         <h1 class="om-os-hero__title">Om os</h1>

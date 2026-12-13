@@ -43,21 +43,37 @@ if (file_exists($popupJsonPath)) {
 <?php include('components/navbar.php');?>
 <?php $popupSource = 'kaffe'; ?>
 
-<!-- Hero -->
-<!--
-<img src="img/hero/kaffe.png" class="hero_img"/>
-<div class="d-flex flex-column gap-5 hero_div">
-    <div>
-        <h1 class="h1_mobile">Kaffe</h1>
-        <h1 class="h1_desktop">Kaffe</h1>
-    </div>
+<div class="d-none d-md-block kage-hero">
+    <img src="img/hero/kaffe_desktop.png" alt="Kaffe" class="kage-hero-img">
+    <h1>Kaffe</h1>
 </div>
 
--->
-<div class="kage-hero">
+<div class="d-block d-md-none kage-hero">
     <img src="img/hero/kaffe.png" alt="Kaffe" class="kage-hero-img">
     <h1>Kaffe</h1>
 </div>
+
+<!--
+<section class="coffee-hero d-block d-md-none" aria-label="Kaffe">
+    <img src="img/hero/kaffe.png" class="hero_img" alt="Kaffekop med latte art">
+    <div class="d-flex flex-column gap-5 hero_div">
+       <div>
+            <h1 class="h1_mobile">Kaffe</h1>
+            <h1 class="h1_desktop">Kaffe</h1>
+        </div>
+    </div>
+</section>
+
+<section class="coffee-hero d-none d-md-block" aria-label="Kaffe">
+    <img src="img/hero/kaffe_desktop.png" class="hero_img" alt="Kaffekop med latte art">
+    <div class="d-flex flex-column gap-5 hero_div">
+        <div>
+             <h1 class="h1_mobile">Kaffe</h1>
+             <h1 class="h1_desktop">Kaffe</h1>
+         </div>
+    </div>
+</section>
+-->
 
 <!-- Søgefelt -->
 <div class="kage-search">

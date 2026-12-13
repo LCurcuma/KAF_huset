@@ -44,10 +44,36 @@ if (file_exists($popupJsonPath)) {
 <?php $popupSource = 'kage'; ?>
 
 <!-- Hero -->
-<div class="kage-hero">
+<div class="d-none d-md-block kage-hero">
+    <img src="img/hero/kage_desktop.png" alt="Kage" class="kage-hero-img">
+    <h1>Kage</h1>
+</div>
+
+<div class="d-block d-md-none kage-hero">
     <img src="img/hero/kage.png" alt="Kage" class="kage-hero-img">
     <h1>Kage</h1>
 </div>
+<!--
+<section class="coffee-hero d-block d-md-none" aria-label="Kage">
+    <img src="img/hero/kage.png" class="hero_img" alt="Kage">
+    <div class="d-flex flex-column gap-5 hero_div">
+        <div>
+            <h1 class="h1_mobile">Kage</h1>
+            <h1 class="h1_desktop">Kage</h1>
+        </div>
+    </div>
+</section>
+
+<section class="coffee-hero d-none d-md-block" aria-label="Kage">
+    <img src="img/hero/kage_desktop.png" class="hero_img" alt="Kage">
+    <div class="d-flex flex-column gap-5 hero_div">
+        <div>
+            <h1 class="h1_mobile">Kage</h1>
+            <h1 class="h1_desktop">Kage</h1>
+        </div>
+    </div>
+</section>
+-->
 
 <!-- intro-kage -->
 <div class="kage-intro">

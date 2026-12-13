@@ -84,7 +84,8 @@ if (file_exists($jsonPathKagePopup)) {
 
 <body class="body">
 <?php include('components/navbar.php');?>
-<img src="img/hero/forside.png" class="hero_img"/>
+<img src="img/hero/forside.png" class="hero_img d-block d-md-none"/>
+<img src="img/hero/forside_desktop.png" class="hero_img d-none d-md-block"/>
 <div class="d-flex flex-column gap-5 hero_div">
     <div>
         <h1 class="h1_mobile">Velkommen til <br/>KAF Huset</h1>
