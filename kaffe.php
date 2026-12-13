@@ -44,12 +44,19 @@ if (file_exists($popupJsonPath)) {
 <?php $popupSource = 'kaffe'; ?>
 
 <!-- Hero -->
+<!--
 <img src="img/hero/kaffe.png" class="hero_img"/>
 <div class="d-flex flex-column gap-5 hero_div">
     <div>
         <h1 class="h1_mobile">Kaffe</h1>
         <h1 class="h1_desktop">Kaffe</h1>
     </div>
+</div>
+
+-->
+<div class="kage-hero">
+    <img src="img/hero/kaffe.png" alt="Kaffe" class="kage-hero-img">
+    <h1>Kaffe</h1>
 </div>
 
 <!-- Søgefelt -->
