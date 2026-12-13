@@ -2,22 +2,116 @@
   {
     "titel": "Kafchino",
     "pris": "45 kr.",
-    "tekst": "Kafchino kombinerer den fyldige smag af espresso med blød, varm mælk og et lækkert...",
     "billede": "img/kaffe/kafchino.png",
-    "maanedens_kage": true
+    "tekst": [
+      "Er du til en god, cremet kop kaffe? Så er Kafchino måske lige noget for dig! Vores kafchino kombinerer den fyldige smag af espresso med blød, varm mælk og et lækkert lag mælkeskum på toppen. ",
+      "Den er perfekt til en hyggelig kaffepause, en god snak med en ven eller bare et lille øjeblik, hvor du kan forkæle dig selv.",
+      "Sær dig godt til rette, tag en slurk, og nyd øjeblikket."
+    ]
   },
   {
     "titel": "Varm kakao",
     "pris": "49 kr.",
-    "tekst": "Når du trænger til noget varmt og lækkert, er en kop varm kakao lige sagen. Nyd den...",
     "billede": "img/kaffe/kakao.png",
-    "maanedens_kage": false
+    "tekst": [
+      "Når du trænger til noget varmt og lækkert, er en kop varm kakao lige sagen. Nyd den bløde, søde smag, og lad varmen sprede sig.",
+      "Vores varme kakao er perfekt til en hyggelig pause, en kold dag eller et lille øjebliks forkælelse. Sæt dig godt til rette, tag en slurk, og nyd lidt ekstra hygge hos KAF. "
+    ]
   },
   {
     "titel": "Kaf’ latte",
     "pris": "45 kr.",
-    "tekst": "En cremet og lækker latte med friskbrygget espresso og silkeblød mælk...",
     "billede": "img/kaffe/latte.png",
-    "maanedens_kage": false
+    "tekst": [
+      "En cremet og lækker latte med friskbrygget espresso og silkeblød mælk...",
+      "Nyd den dejlige kombination af fyldig kaffesmag og blød mælk, der giver en skøn balance i hver eneste slurk. Kaf Latte er perfekt til en hyggelig kaffepause, en god snak med veninderne eller et lille øjebliks forkælelse i hverdagen."
+    ]
+  },
+  {
+    "titel": "Bar Kaf",
+    "pris": "40 kr.",
+    "billede": "img/kaffe/bar_kaf.png",
+    "tekst": [
+      "Trænger du til en god kop kaffe? Vores Bar KAF er perfekt til en lille pause i hverdagen...",
+      "Nyd en dejlig kop kaffe, og lad roen sænke sig. Uanset om du har brug for et lille energiboost, en hyggelig stund med en ven eller bare et øjeblik for dig selv, er Bar KAF et godt valg. Tag en slurk, læn dig tilbage, og nyd kaffepausen hos KAF."
+    ]
+  },
+  {
+    "titel": "Lil Stærk",
+    "pris": "40 kr.",
+    "billede": "img/kaffe/lil_stærk.png",
+    "tekst": [
+      "Til dig, der gerne vil have kaffen stærk og serveret i en lille kop. Lil’ stærk er perfekt, når du trænger til et hurtigt kaffefix eller bare vil nyde en intens kop kaffe.",
+      "Lille, men med masser af karakter! Nyd den som en lille opkvikker i hverdagen eller som en del af en hyggelig kaffepause hos KAF."
+    ]
+  },
+  {
+    "titel": "Bjarnen",
+    "pris": "40 kr.",
+    "billede": "img/kaffe/bjarnes.png",
+    "tekst": [
+      "En kraftig Long Dark med en intens, mørk smag og masser af karakter...",
+      "Til dig, der elsker en kop kaffe med lidt ekstra styrke og dybde, og med historien omkring den. Bjørnen er perfekt, når du trænger til en god, kraftig kaffe, der giver lidt ekstra energi i hverdagen.",
+      "Sæt dig godt til rette, tag en slurk, og nyd den intense kaffesmag hos KAF."
+    ]
+  },
+  {
+    "titel": "Macchiato",
+    "pris": "40 kr.",
+    "billede": "img/kaffe/macchiato.png",
+    "tekst": [
+      "En fyldig espresso med et strejf af varm, cremet mælk og et let lag mælkeskum...",
+      "Macchiato er perfekt til dig, der elsker den intense smag af espresso, men gerne vil have et lille strejf af blødhed. En lille kop med masser af karakter – ideel til en hyggelig kaffepause eller et hurtigt øjebliks forkælelse hos KAF."
+    ]
+  },
+  {
+    "titel": "Americano",
+    "pris": "40 kr.",
+    "billede": "img/kaffe/americano.png",
+    "tekst": [
+      "En klassisk espresso fortyndet med varmt vand, der giver en rund og fyldig kaffesmag...",
+      "Americano er perfekt til dig, der elsker en god kop sort kaffe med masser af smag. Den har en dejlig balance mellem styrke og blødhed og er ideel til en rolig kaffepause, en hyggelig snak eller et lille pusterum i hverdagen.",
+      "Nyd den varm, og lad kaffepausen blive lidt ekstra hyggelig hos KAF."
+    ]
+  },
+  {
+    "titel": "Espresso",
+    "pris": "45 kr.",
+    "billede": "img/kaffe/Espresso.png",
+    "tekst": [
+      "Intensiv og aromatisk espresso med fyldig smag – en lille kop med masser af karakter...",
+      "Til dig, der elsker kaffe med power! Espresso er perfekt, når du trænger til et hurtigt energiboost eller bare vil nyde den intense smag af god kaffe.",
+      "Lille i størrelse, men stor på smag. Nyd en ægte kaffepause hos KAF!"
+    ]
+  },
+  {
+    "titel": "Iskaffe",
+    "pris": "45 kr.",
+    "billede": "img/kaffe/iskaffe.png",
+    "tekst": [
+      "Kold og forfriskende kaffe med espresso, mælk og isterninger – perfekt til en varm dag...",
+      "Vores iskaffe er en dejlig kombination af fyldig kaffesmag og blød, cremet mælk. Den er perfekt, når solen skinner, eller når du bare trænger til noget lækkert og forfriskende.",
+      "Tag en slurk, nyd den kolde kaffe, og lad sommerstemningen flytte med ind hos KAF."
+    ]
+  },
+  {
+    "titel": "Frappe",
+    "pris": "49 kr.",
+    "billede": "img/kaffe/frappe.png",
+    "tekst": [
+      "En cremet og iskold kaffedrik med blød konsistens og lækker kaffesmag...",
+      "Vores frappé er perfekt til dig, der elsker kaffe med et forfriskende twist. Den kølige og cremede konsistens gør den til en lækker lille forkælelse, især på varme dage, eller når du bare trænger til noget ekstra godt.",
+      "Tag en slurk, nyd den kolde kaffeglæde, og forkæl dig selv hos KAF."
+    ]
+  },
+  {
+    "titel": "Te",
+    "pris": "25 kr.",
+    "billede": "img/kaffe/te.png",
+    "tekst": [
+      "Vælg mellem forskellige teer med delikate aromaer og en dejlig varm kop fuld af smag...",
+      "Uanset om du er til en mild og blomstret te eller en mere fyldig smag, er der noget hyggeligt ved en god kop te. Den er perfekt til en rolig pause, en hyggelig snak eller et lille øjeblik, hvor du bare kan læne dig tilbage og nyde varmen.",
+      "Find din favorit, og nyd en hyggelig stund hos KAF."
+    ]
   }
-]
+  ]
