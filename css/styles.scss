@@ -775,6 +775,121 @@ $grid-breakpoints: (
 		color: $black;
 		pointer-events: none;
 	}
+
+	@include media-breakpoint-up(lg) {
+		padding: 1.6rem 1.15rem 1.4rem 1.15rem;
+
+		&__img-wrap {
+			width: 104px;
+			height: 104px;
+			margin-bottom: 0.9rem;
+		}
+
+		&__title {
+			font-size: 13.5px;
+		}
+
+		&__text {
+			font-size: 11.5px;
+			line-height: 1.45;
+			margin-bottom: 0.9rem;
+		}
+
+		&__price {
+			font-size: 12.5px;
+			margin-bottom: 0.8rem;
+		}
+
+		&__btn {
+			padding: 0.42rem 1.5rem;
+			font-size: 11.5px;
+		}
+
+		&__badge {
+			top: -10px;
+			right: -10px;
+			width: 72px;
+			height: 72px;
+			font-size: 10px;
+		}
+	}
+
+	@include media-breakpoint-up(xl) {
+		padding: 1.85rem 1.35rem 1.6rem 1.35rem;
+
+		&__img-wrap {
+			width: 120px;
+			height: 120px;
+			margin-bottom: 1.05rem;
+		}
+
+		&__title {
+			font-size: 14.5px;
+		}
+
+		&__text {
+			font-size: 12.5px;
+			line-height: 1.5;
+			margin-bottom: 1.05rem;
+		}
+
+		&__price {
+			font-size: 13.5px;
+			margin-bottom: 0.95rem;
+		}
+
+		&__btn {
+			padding: 0.48rem 1.75rem;
+			font-size: 12px;
+		}
+
+		&__badge {
+			top: -12px;
+			right: -12px;
+			width: 82px;
+			height: 82px;
+			font-size: 10.5px;
+		}
+	}
+
+	@include media-breakpoint-up(xxl) {
+		padding: 2.1rem 1.55rem 1.8rem 1.55rem;
+
+		&__img-wrap {
+			width: 136px;
+			height: 136px;
+			margin-bottom: 1.2rem;
+		}
+
+		&__title {
+			font-size: 16px;
+		}
+
+		&__text {
+			font-size: 13.5px;
+			line-height: 1.55;
+			margin-bottom: 1.2rem;
+		}
+
+		&__price {
+			font-size: 14.5px;
+			margin-bottom: 1.05rem;
+		}
+
+		&__btn {
+			padding: 0.52rem 2rem;
+			font-size: 13px;
+		}
+
+		&__badge {
+			top: -14px;
+			right: -14px;
+			width: 90px;
+			height: 90px;
+			font-size: 11px;
+		}
+	}
+
 }
 //----produkt-kort-desktop---//
 
@@ -787,6 +902,25 @@ $grid-breakpoints: (
 	max-width: 1140px;
 	margin: 0 auto;
 	padding: 0 2rem 3rem 2rem;
+
+	@include media-breakpoint-up(lg) {
+		gap: 1.25rem;
+		max-width: 960px;
+		padding: 0 1.5rem 2.75rem 1.5rem;
+	}
+
+	@include media-breakpoint-up(xl) {
+		gap: 1.5rem;
+		max-width: 1140px;
+		padding: 0 2rem 3rem 2rem;
+	}
+
+	@include media-breakpoint-up(xxl) {
+		gap: 1.85rem;
+		max-width: 1320px;
+		padding: 0 2.5rem 3.5rem 2.5rem;
+	}
+
 }
 //----produkt-grid---//
 
