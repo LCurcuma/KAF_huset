@@ -50,4 +50,31 @@
         </div>
     </div>
 
+    <!-- Fold-ud historie -->
+    <div class="om-os-story">
+        <div class="om-os-story__text">
+            <p>Bag KAF huset står jeg, Clara Daae – mor, foredragsholder og kaffeelsker med mod på livet.</p>
+            <p>Idéen til KAF huset opstod ikke ud af ingenting, men ud af den største sorg og den vigtigste livslektie, jeg nogensinde har fået<span class="om-os-story__dots">...</span><span class="om-os-story__period">.</span></p>
+
+            <div class="om-os-story__more" id="omOsStoryMore">
+                <p>Da min far gik bort efter sygdom, blev jeg mindet om, hvor vigtigt det er at følge sine drømme, mens man kan. Han drømte om at åbne sin egen pladebutik, men fik aldrig ført drømmen ud i livet.</p>
+                <p>Hans historie fik mig til at tænke: Livet er for kort til at lade frygten holde os tilbage. Derfor tog jeg springet, og i september 2026 åbnede jeg dørene til KAF huset.</p>
+                <p>For mig er KAF huset mere end bare kaffe. Det skal være et hyggeligt og rummeligt sted, hvor alle kan føle sig velkomne og være præcis, som de er.</p>
+            </div>
+        </div>
+
+        <button type="button" class="om-os-story__btn" id="omOsStoryBtn" aria-expanded="false" aria-controls="omOsStoryMore">
+            <span class="om-os-story__btn-text">Læs mere om min historie</span>
+            <svg class="om-os-story__arrow" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 6L8 10.5L12.5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </div>
+
 <?php include __DIR__ . '/components/footer.php';?>
+
+<script src="func/om-os.js" defer></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
