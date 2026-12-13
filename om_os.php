@@ -37,4 +37,10 @@
     </div>
 </div>
 
+    <!-- Historien bag KAF huset -->
+    <div class="om-os-intro">
+        <h2 class="om-os-intro__title">Historien bag KAF huset</h2>
+        <p class="om-os-intro__subtitle">Livet er for kort til "hvad nu hvis".</p>
+    </div>
+
 <?php include __DIR__ . '/components/footer.php';?>
