@@ -2911,6 +2911,62 @@ $grid-breakpoints: (
 		color: $black;
 		display: block;
 	}
+
+	@include media-breakpoint-up(sm) {
+		padding: 0 2rem 2.5rem;
+
+		&__card {
+			max-width: 396px;
+			padding: 1.5rem 1.5rem 1.25rem;
+		}
+
+		&__text {
+			font-size: 14.5px;
+			line-height: 26px;
+		}
+
+		&__divider {
+			max-width: 270px;
+		}
+	}
+
+	@include media-breakpoint-up(md) {
+		padding: 0 2.5rem 2.75rem;
+
+		&__card {
+			max-width: 480px;
+			padding: 1.75rem 2rem 1.5rem;
+		}
+
+		&__text {
+			margin-bottom: 1rem;
+			font-size: 15px;
+			line-height: 27px;
+		}
+
+		&__divider {
+			max-width: 310px;
+			gap: 1rem;
+		}
+	}
+
+	@include media-breakpoint-up(mg) {
+		padding: 0 3rem 3rem;
+
+		&__card {
+			max-width: 544px;
+			padding: 2rem 2.25rem 1.65rem;
+		}
+
+		&__text {
+			font-size: 15.5px;
+			line-height: 28px;
+		}
+
+		&__divider {
+			max-width: 340px;
+		}
+	}
 }
 
 //----om os velkomstboks---//
