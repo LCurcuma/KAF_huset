@@ -126,6 +126,40 @@
     </div>
 </div>
 
+<!-- Kontakt os -->
+<div class="om-os-contact">
+    <div class="om-os-contact__inner">
+        <h2 class="om-os-contact__title">Kontakt os</h2>
+        <p class="om-os-contact__subtitle">
+            send os gerne en besked via kontaktformularen eller på claradaae@gmail.com.
+        </p>
+
+        <form class="om-os-contact__form" id="omOsContactForm">
+            <div class="om-os-contact__row">
+                <input type="text" name="navn" class="om-os-contact__input" placeholder="Navn" aria-label="Navn" required>
+                <input type="email" name="email" class="om-os-contact__input" placeholder="Email" aria-label="Email" required>
+            </div>
+
+            <textarea name="besked" class="om-os-contact__textarea" placeholder="Skriv besked her" aria-label="Skriv besked her" required></textarea>
+
+            <div class="om-os-contact__actions">
+                <button type="submit" class="om-os-contact__btn">Send</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Pop-up ved afsendt besked -->
+<div class="om-os-popup" id="omOsContactPopup" role="dialog" aria-modal="true" aria-labelledby="omOsPopupTitle" hidden>
+    <div class="om-os-popup__box">
+        <h3 class="om-os-popup__title" id="omOsPopupTitle">Tak for din besked!</h3>
+        <p class="om-os-popup__text">
+            Din besked er sendt med succes. Jeg vender tilbage til dig hurtigst muligt.
+        </p>
+        <button type="button" class="om-os-popup__close" id="omOsPopupCloseBtn">Luk</button>
+    </div>
+</div>
+
 <?php include __DIR__ . '/components/footer.php';?>
 
 <script src="func/om-os.js" defer></script>

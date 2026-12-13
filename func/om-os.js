@@ -18,7 +18,7 @@ if (galleryTrack && prevBtn && nextBtn) {
     const originalSlides = Array.from(galleryTrack.children);
     const totalSlides = originalSlides.length;
 
-    // Klon første billede og læg det til sidst for glat loop fremad
+    // Kloner første billede og lægger det til sidst for glat loop fremad
     const firstClone = originalSlides[0].cloneNode(true);
     galleryTrack.appendChild(firstClone);
 
@@ -47,7 +47,7 @@ if (galleryTrack && prevBtn && nextBtn) {
         if (isMoving) return;
 
         if (currentIndex === 0) {
-            // Hop lynhurtigt til klonen (billede 1) og glid baglæns til billede 6
+            // Hopper lynhurtigt til klonen (billede 1) og glid baglæns til billede 6
             isMoving = true;
             goToSlide(totalSlides, false);
             galleryTrack.getBoundingClientRect(); // tvinger browseren til at registrere hoppet
@@ -59,10 +59,36 @@ if (galleryTrack && prevBtn && nextBtn) {
     });
 
     galleryTrack.addEventListener('transitionend', () => {
-        // Når vi er landet på klonen efter billede 6, nulstil usynligt til rigtigt billede 1
+        // Når der landes på klonen efter billede 6, nulstilles usynligt til rigtigt billede 1
         if (currentIndex === totalSlides) {
             goToSlide(0, false);
         }
         isMoving = false;
+    });
+}
+
+const contactForm = document.getElementById('omOsContactForm');
+const contactPopup = document.getElementById('omOsContactPopup');
+const popupCloseBtn = document.getElementById('omOsPopupCloseBtn');
+
+if (contactForm && contactPopup && popupCloseBtn) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault(); // Stopper siden fra at genindlæse eller sende videre
+        contactPopup.hidden = false;
+        popupCloseBtn.focus();
+    });
+
+    const closePopupAndReset = () => {
+        contactPopup.hidden = true;
+        contactForm.reset(); // Nulstiller alle felter i formularen
+    };
+
+    popupCloseBtn.addEventListener('click', closePopupAndReset);
+
+    // Luk også hvis man klikker udenfor selve boksen på den mørke baggrund
+    contactPopup.addEventListener('click', (e) => {
+        if (e.target === contactPopup) {
+            closePopupAndReset();
+        }
     });
 }
