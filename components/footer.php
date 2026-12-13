@@ -33,30 +33,37 @@ $tiktokIcon = $iconPath . 'tiktok.png';
             <p class="kaf-footer__cvr">CVR-nummer: 46771117</p>
         </div>
 
+        <div class="kaf-footer__hours" aria-label="Åbningstider">
+            <h2 class="kaf-footer__heading">Åbningstider</h2>
+
+            <dl class="kaf-footer__hours-list">
+                <div class="kaf-footer__hours-row">
+                    <dt>Man-tor</dt>
+                    <span class="kaf-footer__dots" aria-hidden="true"></span>
+                    <dd>10:00 - 17:30</dd>
+                </div>
+
+                <div class="kaf-footer__hours-row">
+                    <dt>Fre</dt>
+                    <span class="kaf-footer__dots" aria-hidden="true"></span>
+                    <dd>10:00 - 18:00</dd>
+                </div>
+
+                <div class="kaf-footer__hours-row">
+                    <dt>Lør-søn</dt>
+                    <span class="kaf-footer__dots" aria-hidden="true"></span>
+                    <dd>10:00 - 15:00</dd>
+                </div>
+            </dl>
+        </div>
+
         <div class="kaf-footer__right">
-            <section class="kaf-footer__hours" aria-label="Åbningstider">
-                <h2 class="kaf-footer__heading">Åbningstider</h2>
-
-                <dl class="kaf-footer__hours-list">
-                    <div class="kaf-footer__hours-row">
-                        <dt>Man-tor</dt>
-                        <span class="kaf-footer__dots" aria-hidden="true"></span>
-                        <dd>10:00 - 17:30</dd>
-                    </div>
-
-                    <div class="kaf-footer__hours-row">
-                        <dt>Fre</dt>
-                        <span class="kaf-footer__dots" aria-hidden="true"></span>
-                        <dd>10:00 - 18:00</dd>
-                    </div>
-
-                    <div class="kaf-footer__hours-row">
-                        <dt>Lør-søn</dt>
-                        <span class="kaf-footer__dots" aria-hidden="true"></span>
-                        <dd>10:00 - 15:00</dd>
-                    </div>
-                </dl>
-            </section>
+            <nav class="kaf-footer__nav" aria-label="Footer navigation">
+                <a href="/index.php">Forside</a>
+                <a href="/kaffe.php">Kaffe</a>
+                <a href="/kage.php">Kage</a>
+                <a href="/om_os.php">Om os</a>
+            </nav>
 
             <nav class="kaf-footer__social" aria-label="Sociale medier">
                 <a href="https://www.facebook.com/profile.php?id=61595494290360" target="_blank" rel="noopener noreferrer" aria-label="Facebook">

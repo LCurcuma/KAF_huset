@@ -941,17 +941,21 @@ $grid-breakpoints: (
 	&__content {
 		position: absolute;
 		inset: 0;
-		display: flex;
-		justify-content: space-between;
-		align-items: flex-start;
-		gap: 2.25rem;
+		display: grid;
+		grid-template-columns: 1fr auto;
+		grid-template-rows: auto 1fr;
+		column-gap: 1.5rem;
+		align-items: start;
 		padding: 9.25rem 1.75rem 2.5rem 1.75rem;
-		color:$background;
+		color: $background;
 		font-family: brodtekst, sans-serif;
 		font-size: 12px;
 		line-height: 1.4;
 	}
-	&__info{
+
+	&__info {
+		grid-column: 1;
+		grid-row: 1 / -1;
 		display: flex;
 		flex-direction: column;
 	}
@@ -999,17 +1003,12 @@ $grid-breakpoints: (
 		opacity: 0.9;
 	}
 
-	&__right {
-		display: flex;
-		flex-direction: column;
-		align-items: flex-end;
-		flex: 1;
+	&__hours {
+		grid-column: 2;
+		grid-row: 1;
+		width: 100%;
 		max-width: 185px;
 		padding-top: 1.15rem;
-	}
-
-	&__hours {
-		width: 100%;
 	}
 
 	&__heading {
@@ -1028,8 +1027,9 @@ $grid-breakpoints: (
 
 	&__hours-row {
 		display: flex;
+		justify-content: space-between;
 		align-items: baseline;
-		gap: 2px;
+		gap: 0.75rem;
 
 		dt {
 			font-weight: normal;
@@ -1042,17 +1042,26 @@ $grid-breakpoints: (
 		}
 	}
 
-	&__dots {
-		flex: 1;
-		border-bottom: $background;
-		min-width: 10px;
+
+	&__right {
+		grid-column: 2;
+		grid-row: 2;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+		justify-content: flex-start;
+		max-width: 185px;
+	}
+
+	&__nav {
+		display: none;
 	}
 
 	&__social {
 		display: flex;
 		align-items: center;
 		gap: 0.55rem;
-		margin-top: 3.75rem;
+		margin-top: 2.25rem;
 
 		a {
 			color: inherit;
@@ -1070,7 +1079,7 @@ $grid-breakpoints: (
 		height: 460px;
 
 		&__content {
-			gap: 3rem;
+			column-gap: 2.5rem;
 			padding: 12rem 2.75rem 1.25rem 2.75rem;
 			font-size: 13px;
 		}
@@ -1079,8 +1088,12 @@ $grid-breakpoints: (
 			height: 42px;
 		}
 
+		&__hours,
 		&__right {
 			max-width: 220px;
+		}
+
+		&__hours {
 			padding-top: 1.25rem;
 		}
 
@@ -1090,7 +1103,7 @@ $grid-breakpoints: (
 
 		&__social {
 			gap: 0.7rem;
-			margin-top: 3.5rem;
+			margin-top: 2.25rem;
 		}
 
 		&__social-icon {
@@ -1103,7 +1116,7 @@ $grid-breakpoints: (
 		height: 520px;
 
 		&__content {
-			gap: 4rem;
+			column-gap: 3.5rem;
 			padding: 14.25rem 4rem 2rem 4rem;
 			font-size: 14px;
 			line-height: 1.5;
@@ -1113,8 +1126,12 @@ $grid-breakpoints: (
 			height: 48px;
 		}
 
+		&__hours,
 		&__right {
 			max-width: 260px;
+		}
+
+		&__hours {
 			padding-top: 1.5rem;
 		}
 
@@ -1124,7 +1141,7 @@ $grid-breakpoints: (
 
 		&__social {
 			gap: 0.85rem;
-			margin-top: 4.25rem;
+			margin-top: 2.75rem;
 		}
 
 		&__social-icon {
@@ -1137,7 +1154,7 @@ $grid-breakpoints: (
 		height: 560px;
 
 		&__content {
-			gap: 5rem;
+			column-gap: 4.5rem;
 			padding: 16rem 5rem 2.25rem 5rem;
 			font-size: 15px;
 		}
@@ -1146,8 +1163,12 @@ $grid-breakpoints: (
 			height: 52px;
 		}
 
+		&__hours,
 		&__right {
 			max-width: 290px;
+		}
+
+		&__hours {
 			padding-top: 1.75rem;
 		}
 
@@ -1157,7 +1178,7 @@ $grid-breakpoints: (
 
 		&__social {
 			gap: 1rem;
-			margin-top: 4.75rem;
+			margin-top: 3rem;
 		}
 
 		&__social-icon {
@@ -1165,6 +1186,208 @@ $grid-breakpoints: (
 			height: 28px;
 		}
 	}
+
+	@include media-breakpoint-up(lg) {
+			height: 465px;
+			background-color: transparent;
+
+			&__img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				object-position: center 20%;
+				transform: scale(1.03);
+			}
+
+			&__content {
+				position: absolute;
+				inset: 0;
+				width: 100%;
+				max-width: 920px;
+				margin: 0 auto;
+				display: grid;
+				grid-template-columns: 1fr auto 1fr;
+				grid-template-rows: auto;
+				align-items: start;
+				gap: 3.5rem;
+				padding: 14rem 2rem 2.5rem 2rem;
+				font-size: 12.5px;
+				line-height: 1.4;
+			}
+
+			&__info {
+				grid-column: 1;
+				grid-row: 1;
+			}
+
+			&__logo {
+				height: 46px;
+			}
+
+			&__company {
+				margin-bottom: 0.45rem;
+			}
+
+			&__contact {
+				gap: 0.25rem;
+				margin-bottom: 0.55rem;
+			}
+
+			&__address {
+				margin-bottom: 0.55rem;
+			}
+
+			&__hours {
+				grid-column: 2;
+				grid-row: 1;
+				width: 280px;
+				max-width: 280px;
+				padding: 1rem 1.25rem;
+				margin-top: 1.75rem;
+				border: 1.5px solid rgba($background, 0.7);
+				border-radius: 10px;
+			}
+
+			&__heading {
+				font-size: 13px;
+				margin-bottom: 0.65rem;
+			}
+
+			&__hours-list {
+				gap: 0.4rem;
+			}
+
+			&__hours-row {
+				justify-content: space-between;
+				gap: 1rem;
+			}
+
+			&__right {
+				grid-column: 3;
+				grid-row: 1;
+				max-width: none;
+				padding-top: 1.25rem;
+				align-items: flex-end;
+				justify-content: flex-start;
+			}
+
+			&__nav {
+				display: flex;
+				flex-direction: column;
+				align-items: flex-end;
+				gap: 0.35rem;
+
+				a {
+					color: $background;
+					text-decoration: none;
+					font-size: 13px;
+
+					&:hover {
+						text-decoration: underline;
+					}
+				}
+			}
+
+			&__social {
+				margin-top: 2.5rem;
+				gap: 0.85rem;
+			}
+
+			&__social-icon {
+				width: 24px;
+				height: 24px;
+			}
+		}
+
+		@include media-breakpoint-up(xl) {
+			height: 510px;
+
+			&__content {
+				max-width: 1120px;
+				gap: 4.5rem;
+				padding: 15.5rem 2.5rem 3rem 2.5rem;
+				font-size: 13.5px;
+				line-height: 1.45;
+			}
+
+			&__logo {
+				height: 52px;
+			}
+
+			&__hours {
+				width: 310px;
+				max-width: 310px;
+				padding: 1.15rem 1.45rem;
+				margin-top: 2rem;
+			}
+
+			&__heading {
+				font-size: 14px;
+			}
+
+			&__nav {
+				gap: 0.45rem;
+
+				a {
+					font-size: 14px;
+				}
+			}
+
+			&__social {
+				margin-top: 3rem;
+				gap: 1rem;
+			}
+
+			&__social-icon {
+				width: 26px;
+				height: 26px;
+			}
+		}
+
+		@include media-breakpoint-up(xxl) {
+			height: 555px;
+
+			&__content {
+				max-width: 1280px;
+				gap: 5.5rem;
+				padding: 17rem 3rem 3.5rem 3rem;
+				font-size: 14.5px;
+				line-height: 1.5;
+			}
+
+			&__logo {
+				height: 58px;
+			}
+
+			&__hours {
+				width: 340px;
+				max-width: 340px;
+				padding: 1.3rem 1.65rem;
+				margin-top: 2.25rem;
+			}
+
+			&__heading {
+				font-size: 15px;
+			}
+
+			&__nav {
+				gap: 0.5rem;
+
+				a {
+					font-size: 15px;
+				}
+			}
+
+			&__social {
+				margin-top: 3.5rem;
+				gap: 1.15rem;
+			}
+
+			&__social-icon {
+				width: 28px;
+				height: 28px;
+			}
+		}
 
 }
 //----footer---//
