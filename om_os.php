@@ -43,4 +43,11 @@
         <p class="om-os-intro__subtitle">Livet er for kort til "hvad nu hvis".</p>
     </div>
 
+    <!-- Portræt billede -->
+    <div class="om-os-portrait">
+        <div class="om-os-portrait__wrap">
+            <img src="img/om_os/clara.png" alt="Clara Daae – stifter af KAF Huset" class="om-os-portrait__img">
+        </div>
+    </div>
+
 <?php include __DIR__ . '/components/footer.php';?>
