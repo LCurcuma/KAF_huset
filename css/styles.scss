@@ -3068,6 +3068,111 @@ $grid-breakpoints: (
 		letter-spacing: 0.05em;
 		cursor: pointer;
 	}
+
+	@include media-breakpoint-up(sm) {
+		padding: 0 2rem 2.75rem;
+
+		&__inner {
+			max-width: 396px;
+		}
+
+		&__title {
+			font-size: 17px;
+		}
+
+		&__subtitle {
+			font-size: 13px;
+			line-height: 23px;
+		}
+
+		&__input {
+			height: 40px;
+			font-size: 13.5px;
+		}
+
+		&__textarea {
+			min-height: 150px;
+			font-size: 13.5px;
+		}
+
+		&__btn {
+			min-width: 104px;
+			height: 36px;
+			font-size: 13.5px;
+		}
+	}
+
+	@include media-breakpoint-up(md) {
+		padding: 0 2.5rem 3rem;
+
+		&__inner {
+			max-width: 480px;
+		}
+
+		&__title {
+			font-size: 18px;
+		}
+
+		&__subtitle {
+			margin-bottom: 1.4rem;
+			font-size: 13.5px;
+			line-height: 24px;
+		}
+
+		&__row {
+			gap: 0.9rem;
+		}
+
+		&__form {
+			gap: 1rem;
+		}
+
+		&__input {
+			height: 42px;
+			font-size: 14px;
+		}
+
+		&__textarea {
+			min-height: 165px;
+			font-size: 14px;
+		}
+
+		&__btn {
+			min-width: 112px;
+			height: 38px;
+			font-size: 14px;
+		}
+	}
+
+	@include media-breakpoint-up(mg) {
+		padding: 0 3rem 3.25rem;
+
+		&__inner {
+			max-width: 544px;
+		}
+
+		&__title {
+			font-size: 19px;
+		}
+
+		&__subtitle {
+			font-size: 14px;
+		}
+
+		&__input {
+			height: 44px;
+		}
+
+		&__textarea {
+			min-height: 180px;
+		}
+
+		&__btn {
+			min-width: 120px;
+			height: 40px;
+			font-size: 14.5px;
+		}
+	}
 }
 
 //----om os kontakt pop-up---//
