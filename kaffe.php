@@ -75,6 +75,13 @@ if (file_exists($popupJsonPath)) {
 </section>
 -->
 
+<!-- intro-kage -->
+<div class="kage-intro">
+    <p class="kage-intro__text">
+        Tag en pause fra hverdagen med en god kop kaffe.<br> Hos KAF Huset finder du alt fra klassiske kaffefavoritter til cremede specialiteter – brygget med kærlighed og serveret med hygge i hver eneste kop.    </p>
+    <div class="kage-intro__heart" aria-hidden="true">♡</div>
+</div>
+
 <!-- Søgefelt -->
 <div class="kage-search">
     <label for="kage-search-input" class="visually-hidden">Søg efter kaffe</label>
