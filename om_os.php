@@ -71,6 +71,44 @@
         </button>
     </div>
 
+<!-- Billedkarrusel -->
+<div class="om-os-gallery" aria-label="Billeder fra KAF Huset">
+    <div class="om-os-gallery__frame">
+        <div class="om-os-gallery__track" id="omOsGalleryTrack">
+            <div class="om-os-gallery__slide">
+                <img src="img/om_os/butik1.png" alt="KAF Huset billede 1" class="om-os-gallery__img">
+            </div>
+            <div class="om-os-gallery__slide">
+                <img src="img/om_os/butik2.png" alt="KAF Huset billede 2" class="om-os-gallery__img">
+            </div>
+            <div class="om-os-gallery__slide">
+                <img src="img/om_os/butik3.png" alt="KAF Huset billede 3" class="om-os-gallery__img">
+            </div>
+            <div class="om-os-gallery__slide">
+                <img src="img/om_os/butik4.png" alt="KAF Huset billede 4" class="om-os-gallery__img">
+            </div>
+            <div class="om-os-gallery__slide">
+                <img src="img/om_os/butik5.png" alt="KAF Huset billede 5" class="om-os-gallery__img">
+            </div>
+            <div class="om-os-gallery__slide">
+                <img src="img/om_os/butik6.png" alt="KAF Huset billede 6" class="om-os-gallery__img">
+            </div>
+        </div>
+
+        <button type="button" class="om-os-gallery__btn om-os-gallery__btn--prev" id="omOsPrevBtn" aria-label="Forrige billede">
+            <svg width="12" height="20" viewBox="0 0 12 20" fill="none" aria-hidden="true">
+                <path d="M10 2L2 10L10 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+
+        <button type="button" class="om-os-gallery__btn om-os-gallery__btn--next" id="omOsNextBtn" aria-label="Næste billede">
+            <svg width="12" height="20" viewBox="0 0 12 20" fill="none" aria-hidden="true">
+                <path d="M2 2L10 10L2 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </div>
+</div>
+
 <?php include __DIR__ . '/components/footer.php';?>
 
 <script src="func/om-os.js" defer></script>
