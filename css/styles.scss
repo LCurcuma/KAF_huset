@@ -465,14 +465,22 @@ $grid-breakpoints: (
 		border: none;
 		border-radius: 10px;
 		padding: 0.45rem 1.65rem;
+		box-shadow: 0 4px 10px rgba(41, 16, 10, 0.22);
 		font-family: overskrift, sans-serif;
 		font-size: 12px;
 		font-weight: 400;
 		cursor: pointer;
-		transition: opacity 0.2s ease;
+		transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
 
 		&:hover {
-			opacity: 0.9;
+			opacity: 0.94;
+			transform: translateY(-1px);
+			box-shadow: 0 6px 14px rgba(41, 16, 10, 0.28);
+		}
+
+		&:active {
+			transform: translateY(1px);
+			box-shadow: 0 2px 5px rgba(41, 16, 10, 0.2);
 		}
 	}
 
@@ -795,11 +803,24 @@ $grid-breakpoints: (
 		border: none;
 		border-radius: 10px;
 		padding: 0.45rem 1.35rem;
+		box-shadow: 0 4px 10px rgba(41, 16, 10, 0.22);
 		font-family: overskrift, sans-serif;
 		font-size: 12px;
 		font-weight: 400;
 		line-height: 1.2;
 		cursor: pointer;
+		transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.2s ease;
+
+		&:hover {
+			opacity: 0.92;
+			transform: translateY(-1px);
+			box-shadow: 0 6px 14px rgba(41, 16, 10, 0.28);
+		}
+
+		&:active {
+			transform: translateY(1px);
+			box-shadow: 0 2px 5px rgba(41, 16, 10, 0.2);
+		}
 	}
 
 	@include media-breakpoint-up(sm) {
@@ -1226,14 +1247,22 @@ $grid-breakpoints: (
 		border: none;
 		border-radius: 10px;
 		padding: 0.45rem 1.65rem;
+		box-shadow: 0 6px 16px rgba(41, 16, 10, 0.32);
 		font-family: overskrift, sans-serif;
 		font-size: 12px;
 		font-weight: 400;
 		cursor: pointer;
-		transition: opacity 0.2s ease;
+		transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.2s ease;
 
 		&:hover {
-			opacity: 0.9;
+			opacity: 0.92;
+			transform: translateY(-1px);
+			box-shadow: 0 8px 20px rgba(41, 16, 10, 0.38);
+		}
+
+		&:active {
+			transform: translateY(1px);
+			box-shadow: 0 3px 8px rgba(41, 16, 10, 0.25);
 		}
 	}
 
