@@ -60,7 +60,6 @@ $cartTotal = CartStorage::total($cartItems);
         <div class="desktop-checkout-view" id="desktopCheckoutView" hidden>
             <div class="desktop-checkout-view__header">
                 <button type="button" class="checkout-back-button" data-checkout-back>← Kurv</button>
-                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Luk betaling"></button>
             </div>
             <div class="offcanvas-body">
                 <main class="checkout-page checkout-page--desktop">

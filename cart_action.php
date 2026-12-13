@@ -24,8 +24,9 @@ $action = $request['action'] ?? '';
 
 try {
     if ($action === 'add') {
-        if (($request['source'] ?? '') !== 'kaffe') {
-            cartResponse(400, ['error' => 'Only coffee products can be added right now.']);
+        $source = (string) ($request['source'] ?? '');
+        if (!in_array($source, ['kaffe', 'kage'], true)) {
+            cartResponse(400, ['error' => 'This product type cannot be added to the cart.']);
         }
 
         $productIndex = filter_var($request['index'] ?? null, FILTER_VALIDATE_INT);
@@ -34,27 +35,32 @@ try {
             cartResponse(400, ['error' => 'Invalid product or quantity.']);
         }
 
-        $catalogPath = __DIR__ . '/data/popup-kaffe.json';
+        $catalogPath = __DIR__ . '/data/popup-' . $source . '.json';
         $catalog = json_decode(file_get_contents($catalogPath), true);
         if (!is_array($catalog) || !isset($catalog[$productIndex])) {
-            cartResponse(404, ['error' => 'Coffee product was not found.']);
+            cartResponse(404, ['error' => 'Product was not found.']);
         }
 
         $product = $catalog[$productIndex];
         $title = (string) ($product['titel'] ?? '');
         if ($title === '') {
-            cartResponse(400, ['error' => 'Coffee product is missing a name.']);
+            cartResponse(400, ['error' => 'Product is missing a name.']);
         }
 
+        $id = $source . ':' . $title;
         $unitPrice = CartStorage::unitPrice($product['pris'] ?? '');
         $description = $product['tekst'] ?? '';
         if (is_array($description)) {
             $description = implode(' ', $description);
         }
 
-        $items = CartStorage::update(function ($items) use ($product, $title, $unitPrice, $description, $quantity) {
+        $items = CartStorage::update(function ($items) use ($product, $source, $id, $title, $unitPrice, $description, $quantity) {
             foreach ($items as &$item) {
-                if (($item['id'] ?? '') === $title) {
+                $sameProduct = ($item['source'] ?? '') === $source && ($item['titel'] ?? '') === $title;
+                $legacyCoffee = $source === 'kaffe' && !isset($item['source']) && ($item['id'] ?? '') === $title;
+                if ($sameProduct || $legacyCoffee) {
+                    $item['id'] = $id;
+                    $item['source'] = $source;
                     $item['antal'] = min(99, (int) ($item['antal'] ?? 0) + $quantity);
                     unset($item);
                     return $items;
@@ -63,7 +69,8 @@ try {
             unset($item);
 
             $items[] = [
-                'id' => $title,
+                'id' => $id,
+                'source' => $source,
                 'titel' => $title,
                 'pris' => (string) ($product['pris'] ?? ''),
                 'unit_price' => $unitPrice,

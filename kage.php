@@ -41,6 +41,7 @@ if (file_exists($popupJsonPath)) {
 
 <body class="body">
 <?php include('components/navbar.php');?>
+<?php $popupSource = 'kage'; ?>
 
 <!-- Hero -->
 <div class="kage-hero">
@@ -77,6 +78,7 @@ if (file_exists($popupJsonPath)) {
 
 <script>
     window.POPUP_ITEMS = <?= json_encode($popupItems, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+    window.POPUP_ITEMS_KAGE = window.POPUP_ITEMS;
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

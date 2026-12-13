@@ -9,12 +9,13 @@
         "antal": 1
     },
     {
-        "id": "Varm kakao",
-        "titel": "Varm kakao",
-        "pris": "49 kr.",
-        "unit_price": 49,
-        "billede": "img\/kaffe\/kakao.png",
-        "tekst": "Når du trænger til noget varmt og lækkert, er en kop varm kakao lige sagen. Nyd den bløde, søde smag, og lad varmen sprede sig. Vores varme kakao er perfekt til en hyggelig pause, en kold dag eller et lille øjebliks forkælelse. Sæt dig godt til rette, tag en slurk, og nyd lidt ekstra hygge hos KAF. ",
+        "id": "kage:Julekage",
+        "source": "kage",
+        "titel": "Julekage",
+        "pris": "40 kr.",
+        "unit_price": 40,
+        "billede": "img\/kage\/julekage.png",
+        "tekst": "Der er noget særligt ved julekager, der spreder hygge og julestemning. Nyd en bid af julens søde fristelser, fyldt med dejlige smage, sprødhed og duften af hjemmebag. Uanset om du er til klassiske julesmåkager eller lidt ekstra sødt til kaffen, er der noget, der gør ventetiden på jul endnu hyggeligere.",
         "antal": 1
     }
 ]

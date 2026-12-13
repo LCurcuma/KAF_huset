@@ -36,5 +36,5 @@
         <p class="checkout-total-row">I alt: <strong class="checkout-total"><?= CartStorage::formatPrice($cartTotal) ?></strong></p>
     </section>
 
-    <button class="checkout-pay-button" type="button">Betal</button>
+    <button class="checkout-pay-button" type="button" onclick="alert('Funktionen kommer snart')">Betal</button>
 </form>

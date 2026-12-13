@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         popup.dataset.index = String(index);
         popup.dataset.source = source;
-        if (popupForm) popupForm.hidden = source !== 'kaffe';
+        if (popupForm) popupForm.hidden = !['kaffe', 'kage'].includes(source);
         if (popupStatus) popupStatus.textContent = '';
 
         if (popupImg) {
@@ -99,7 +99,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (popupForm) {
         popupForm.addEventListener('submit', async (event) => {
             event.preventDefault();
-            if (popup.dataset.source !== 'kaffe') return;
+            const source = popup.dataset.source;
+            if (!['kaffe', 'kage'].includes(source)) return;
 
             const quantity = Number.parseInt(popupAntal?.value || '1', 10);
             if (!Number.isInteger(quantity) || quantity < 1 || quantity > 99) {
@@ -116,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
                         action: 'add',
-                        source: 'kaffe',
+                        source,
                         index: Number.parseInt(popup.dataset.index || '0', 10),
                         quantity
                     })
