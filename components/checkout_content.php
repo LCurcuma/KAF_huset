@@ -24,9 +24,15 @@
 
     <section class="checkout-section" aria-labelledby="<?= $checkoutPrefix ?>-method-title">
         <h2 class="checkout-section__title" id="<?= $checkoutPrefix ?>-method-title">Betalingsmetode</h2>
-        <div class="checkout-methods" aria-label="Betalingsmetoder">
-            <img src="img/ikoner/visa.svg" alt="Visa">
-            <img src="img/ikoner/mastercard.svg" alt="Mastercard">
+        <div class="checkout-methods" role="radiogroup" aria-labelledby="<?= $checkoutPrefix ?>-method-title">
+            <input class="visually-hidden" type="radio" name="<?= $checkoutPrefix ?>-payment-method" id="<?= $checkoutPrefix ?>-visa" value="visa" required>
+            <label class="checkout-method-option" for="<?= $checkoutPrefix ?>-visa">
+                <img src="img/ikoner/visa.svg" alt="Visa">
+            </label>
+            <input class="visually-hidden" type="radio" name="<?= $checkoutPrefix ?>-payment-method" id="<?= $checkoutPrefix ?>-mastercard" value="mastercard" required>
+            <label class="checkout-method-option" for="<?= $checkoutPrefix ?>-mastercard">
+                <img src="img/ikoner/mastercard.svg" alt="Mastercard">
+            </label>
         </div>
     </section>
 
