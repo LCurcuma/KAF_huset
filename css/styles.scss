@@ -3234,6 +3234,36 @@ $grid-breakpoints: (
 		letter-spacing: 0.05em;
 		cursor: pointer;
 	}
+
+	@include media-breakpoint-up(sm) {
+		&__box {
+			max-width: 360px;
+			padding: 2rem 1.75rem 1.75rem;
+		}
+
+		&__title {
+			font-size: 15px;
+		}
+
+		&__text {
+			font-size: 13px;
+		}
+	}
+
+	@include media-breakpoint-up(md) {
+		&__box {
+			max-width: 400px;
+			padding: 2.25rem 2rem 2rem;
+		}
+
+		&__title {
+			font-size: 16px;
+		}
+
+		&__text {
+			font-size: 13.5px;
+		}
+	}
 }
 
 //----om os kontaktformular---//
