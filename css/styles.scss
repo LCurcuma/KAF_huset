@@ -875,7 +875,13 @@ $grid-breakpoints: (
 	font-family: overskrift, sans-serif;
 	font-size: 16px;
 
-	@media(min-width: 768px){
+	@media(min-width: 768px) and (max-width: 1199.98px) {
+		max-width: 760px;
+		font-size: 18px;
+		margin: -100px auto 0.75rem;
+	}
+
+	@media(min-width: 1200px) {
 		max-width: 100%;
 		font-size: 18px;
 		margin: -100px 0 25px;
@@ -890,7 +896,13 @@ $grid-breakpoints: (
 	font-family: overskrift, sans-serif;
 	font-size: 16px;
 
-	@media(min-width: 768px){
+	@media(min-width: 768px) and (max-width: 1199.98px) {
+		max-width: 760px;
+		font-size: 18px;
+		margin: 0 auto 0.75rem;
+	}
+
+	@media(min-width: 1200px) {
 		max-width: 100%;
 		font-size: 18px;
 		margin: 0 0 25px;
@@ -901,6 +913,21 @@ $grid-breakpoints: (
 	width: calc(100% - 1.25rem);
 	max-width: 560px;
 	margin: 0 auto;
+
+	@media(min-width: 768px) and (max-width: 1199.98px) {
+		max-width: 760px;
+	}
+}
+
+.home-card-grid {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: stretch;
+	gap: 1.5rem;
+
+	> .produkt-kort {
+		width: 100%;
+		min-width: 0;
+	}
 }
 
 .events-carousel__indicators {

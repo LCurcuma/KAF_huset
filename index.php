@@ -102,7 +102,7 @@ if (file_exists($jsonPathKagePopup)) {
 
     <?php $popupSource = 'events'; ?>
     <?php if ($events): ?>
-        <div id="eventsCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Events" data-bs-touch="true">
+        <div id="eventsCarousel" class="d-xl-none carousel slide events-carousel" aria-label="Events" data-bs-touch="true">
             <div class="carousel-inner">
                 <?php foreach ($events as $index => $kort): ?>
                     <div class="carousel-item<?= $index === 0 ? ' active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $index + 1 ?> af <?= count($events) ?>">
@@ -127,7 +127,7 @@ if (file_exists($jsonPathKagePopup)) {
             <?php endif; ?>
         </div>
 
-        <div id="eventsDesktopCards" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Events">
+        <div id="eventsDesktopCards" class="d-none d-xl-grid home-card-grid" aria-label="Events">
                 <?php foreach ($events as $index => $kort): ?>
             <?php include __DIR__ . '/components/card.php'; ?>
                 <?php endforeach; ?>
@@ -141,7 +141,7 @@ if (file_exists($jsonPathKagePopup)) {
 
     <?php $popupSource = 'kaffe'; ?>
     <?php if ($kaffe): ?>
-        <div id="kaffeCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Kaffe" data-bs-touch="true">
+        <div id="kaffeCarousel" class="d-xl-none carousel slide events-carousel" aria-label="Kaffe" data-bs-touch="true">
             <div class="carousel-inner">
                 <?php foreach ($kaffe as $index => $kort): ?>
                     <div class="carousel-item<?= $index === 0 ? ' active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $index + 1 ?> af <?= count($kaffe) ?>">
@@ -166,7 +166,7 @@ if (file_exists($jsonPathKagePopup)) {
             <?php endif; ?>
         </div>
 
-        <div id="kaffeDesktopCards" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Kaffe">
+        <div id="kaffeDesktopCards" class="d-none d-xl-grid home-card-grid" aria-label="Kaffe">
             <?php foreach ($kaffe as $index => $kort): ?>
                 <?php include __DIR__ . '/components/card.php'; ?>
             <?php endforeach; ?>
@@ -180,7 +180,7 @@ if (file_exists($jsonPathKagePopup)) {
 
     <?php $popupSource = 'kage'; ?>
     <?php if ($kage): ?>
-        <div id="kageCarousel" class="d-lg-none carousel slide events-carousel" aria-label="Kage" data-bs-touch="true">
+        <div id="kageCarousel" class="d-xl-none carousel slide events-carousel" aria-label="Kage" data-bs-touch="true">
             <div class="carousel-inner">
                 <?php foreach ($kage as $index => $kort): ?>
                     <div class="carousel-item<?= $index === 0 ? ' active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $index + 1 ?> af <?= count($kage) ?>">
@@ -205,7 +205,7 @@ if (file_exists($jsonPathKagePopup)) {
             <?php endif; ?>
         </div>
 
-        <div id="kageDesktopCards" class="d-none d-lg-flex flex-row align-items-center justify-content-between gap-4" aria-label="Kage">
+        <div id="kageDesktopCards" class="d-none d-xl-grid home-card-grid" aria-label="Kage">
             <?php foreach ($kage as $index => $kort): ?>
                 <?php include __DIR__ . '/components/card.php'; ?>
             <?php endforeach; ?>
