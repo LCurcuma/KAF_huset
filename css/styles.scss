@@ -532,6 +532,18 @@ $grid-breakpoints: (
 		align-items: center;
 		gap: 0.9rem;
 		margin-top: 1.5rem;
+
+		&[hidden] {
+			display: none;
+		}
+	}
+
+	&__status {
+		min-height: 1em;
+		margin: 0;
+		font-family: brodtekst, sans-serif;
+		font-size: 11px;
+		text-align: center;
 	}
 
 	&__input {
@@ -1530,10 +1542,13 @@ $grid-breakpoints: (
 	height: 40px;
 	width: 140px;
 	margin-left: auto;
+	border: 0;
+	padding: 0;
 	background-color: $black;
 	border-radius: 15px;
 	font-family: brodtekst;
 	color: $background;
+	cursor: pointer;
 }
 
 .betaling_tekst{
@@ -1605,6 +1620,219 @@ $grid-breakpoints: (
 
 .img_trash{
 	height: 20px;
+}
+
+.cart-items {
+	width: 100%;
+}
+
+.cart-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.75rem;
+	margin-bottom: 1.25rem;
+}
+
+.cart-item__image {
+	width: 64px;
+	height: 64px;
+	flex: 0 0 64px;
+	object-fit: cover;
+	border-radius: 50%;
+}
+
+.cart-item__details {
+	flex: 1;
+	min-width: 0;
+}
+
+.cart-item__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.5rem;
+}
+
+.cart-item__header .name_coffee_cart {
+	margin: 0;
+	font-size: 11px;
+}
+
+.cart-item__description {
+	margin: 0.25rem 0 0.5rem;
+	font-size: 10px;
+	line-height: 1.35;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+}
+
+.cart-item__controls {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+}
+
+.cart-quantity {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	padding: 0.1rem 0.3rem;
+	border-radius: 4px;
+	font-size: 10px;
+}
+
+.cart-quantity button {
+	border: 0;
+	padding: 0 0.1rem;
+	background: transparent;
+	color: $black;
+	font: inherit;
+	cursor: pointer;
+}
+
+.cart-quantity button:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.cart-item__remove {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border: 0;
+	padding: 0.1rem;
+	background: transparent;
+	cursor: pointer;
+}
+
+.cart-item__remove .img_trash {
+	width: 15px;
+	height: 17px;
+	object-fit: contain;
+}
+
+.cart-empty {
+	margin: 0 0 1rem;
+	font-family: brodtekst, sans-serif;
+	font-size: 12px;
+	color: $black;
+}
+
+.checkout-page {
+	width: min(100% - 2rem, 520px);
+	margin: 0 auto;
+	padding: 1.25rem 0 2rem;
+}
+
+.desktop-checkout-view {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	min-height: 0;
+}
+
+.desktop-checkout-view[hidden] {
+	display: none;
+}
+
+.desktop-checkout-view__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 1rem 1rem 0.5rem;
+}
+
+.checkout-back-button {
+	border: 0;
+	padding: 0;
+	background: transparent;
+	color: $black;
+	font-family: brodtekst, sans-serif;
+	font-size: 12px;
+}
+
+.checkout-page--desktop {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+.checkout-form {
+	color: $black;
+}
+
+.checkout-section {
+	margin-bottom: 1.1rem;
+}
+
+.checkout-section__title {
+	margin: 0 0 0.55rem;
+	font-family: overskrift, sans-serif;
+	font-size: 12px;
+	font-weight: 400;
+	color: $black;
+}
+
+.checkout-section input {
+	display: block;
+	width: 100%;
+	min-width: 0;
+	margin-bottom: 0.35rem;
+	border: 1px solid #9a8178;
+	border-radius: 7px;
+	padding: 0.35rem 0.65rem;
+	background: rgba(255, 236, 230, 0.75);
+	color: $black;
+	font-family: brodtekst, sans-serif;
+	font-size: 10px;
+}
+
+.checkout-date-time {
+	display: flex;
+	gap: 0.6rem;
+}
+
+.checkout-methods {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.checkout-methods img {
+	width: 36px;
+	height: 36px;
+	object-fit: contain;
+}
+
+.checkout-products .cart-item {
+	margin-bottom: 1rem;
+}
+
+.cart-items--payment .cart-item__image {
+	width: 64px;
+	height: 64px;
+}
+
+.checkout-total-row {
+	margin: 0 0 0.75rem;
+	text-align: right;
+	font-family: overskrift, sans-serif;
+	font-size: 11px;
+}
+
+.checkout-pay-button {
+	display: block;
+	min-width: 105px;
+	margin-left: auto;
+	border: 0;
+	border-radius: 8px;
+	padding: 0.55rem 1.5rem;
+	background: $black;
+	color: $background;
+	font-family: overskrift, sans-serif;
+	font-size: 11px;
 }
 
 .hero_img{

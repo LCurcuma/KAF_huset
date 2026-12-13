@@ -77,7 +77,7 @@ if (file_exists($jsonPathKagePopup)) {
     <meta name="copyright" content="Information om copyright">
     
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link href="css/styles.css" rel="stylesheet" type="text/css">
+    <link href="css/styles.css?v=<?= filemtime(__DIR__ . '/css/styles.css') ?>" rel="stylesheet" type="text/css">
     
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>

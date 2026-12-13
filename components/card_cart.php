@@ -1,21 +1,37 @@
-<div class="d-flex flex-row gap-3 align-items-center mb-5">
-    <img src="img/kaffe/kafchino.png" class="img_kaf"/>
-    <div class="">
-        <div class="d-flex flex-row justify-content-between align-items-center">
-            <p class="name_coffee_cart">Kafchino</p>
-            <p class="name_coffee_cart">45 kr.</p>
-        </div>
-        <p class="coffe_cart_text">Espresso, cremet mælk og et strejf af chokolade – ren forkælelse i en kop.</p>
-        <div class="d-flex flex-row justify-content-between align-items-center">
-            <p class="antal_coffee_cart m-0">Antal:</p>
-            <div class="d-flex flex-row gap-2 align-items-center">
-            <div class="d-flex flex-row gap-3 justify-content-center align-items-center antal_div">
-                <div>-</div>
-                <p class="m-0">1</p>
-                <div>+</div>
-            </div>
-            <img src="img/ikoner/trash.png" class="img_trash"/>
-            </div>
-        </div>
-    </div>
+<div class="cart-items <?= ($cartVariant ?? '') === 'payment' ? 'cart-items--payment' : '' ?>">
+    <?php if (empty($cartItems)): ?>
+        <p class="cart-empty">Kurven er tom.</p>
+    <?php else: ?>
+        <?php foreach ($cartItems as $cartItem): ?>
+            <?php
+            $cartId = htmlspecialchars((string) ($cartItem['id'] ?? ''), ENT_QUOTES, 'UTF-8');
+            $cartTitle = htmlspecialchars((string) ($cartItem['titel'] ?? ''), ENT_QUOTES, 'UTF-8');
+            $cartImage = htmlspecialchars((string) ($cartItem['billede'] ?? ''), ENT_QUOTES, 'UTF-8');
+            $cartText = htmlspecialchars((string) ($cartItem['tekst'] ?? ''), ENT_QUOTES, 'UTF-8');
+            $cartPrice = CartStorage::formatPrice($cartItem['unit_price'] ?? 0);
+            $cartQuantity = (int) ($cartItem['antal'] ?? 1);
+            ?>
+            <article class="cart-item" data-cart-item data-cart-id="<?= $cartId ?>">
+                <img src="<?= $cartImage ?>" class="img_kaf cart-item__image" alt="<?= $cartTitle ?>">
+                <div class="cart-item__details">
+                    <div class="cart-item__header">
+                        <p class="name_coffee_cart"><?= $cartTitle ?></p>
+                        <p class="name_coffee_cart"><?= $cartPrice ?></p>
+                    </div>
+                    <p class="coffe_cart_text cart-item__description"><?= $cartText ?></p>
+                    <div class="cart-item__controls">
+                        <span class="antal_coffee_cart">Antal:</span>
+                        <div class="antal_div cart-quantity">
+                            <button type="button" data-cart-action="decrease" aria-label="Reducer antal af <?= $cartTitle ?>" <?= $cartQuantity <= 1 ? 'disabled' : '' ?>>−</button>
+                            <span data-cart-quantity><?= $cartQuantity ?></span>
+                            <button type="button" data-cart-action="increase" aria-label="Øg antal af <?= $cartTitle ?>">+</button>
+                        </div>
+                        <button type="button" class="cart-item__remove" data-cart-action="remove" aria-label="Fjern <?= $cartTitle ?> fra kurven">
+                            <img src="img/ikoner/trash.png" class="img_trash" alt="">
+                        </button>
+                    </div>
+                </div>
+            </article>
+        <?php endforeach; ?>
+    <?php endif; ?>
 </div>

@@ -34,13 +34,14 @@ if (file_exists($popupJsonPath)) {
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    <link href="css/styles.css" rel="stylesheet" type="text/css">
+    <link href="css/styles.css?v=<?= filemtime(__DIR__ . '/css/styles.css') ?>" rel="stylesheet" type="text/css">
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
 <body class="body">
 <?php include('components/navbar.php');?>
+<?php $popupSource = 'kaffe'; ?>
 
 <!-- Hero -->
 <img src="img/hero/kaffe.png" class="hero_img"/>
@@ -80,6 +81,7 @@ if (file_exists($popupJsonPath)) {
 
 <script>
     window.POPUP_ITEMS = <?= json_encode($popupItems, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+    window.POPUP_ITEMS_KAFFE = window.POPUP_ITEMS;
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

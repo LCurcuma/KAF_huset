@@ -60,11 +60,12 @@ $basisPlaceholderAttr = htmlspecialchars($basisPlaceholder, ENT_QUOTES, 'UTF-8')
                 <label for="produktPopupAntal" class="visually-hidden">
                     <?= $aktivPlaceholderAttr ?>
                 </label>
-                <input type="number" min="1" step="1" class="produkt-popup__input" id="produktPopupAntal" name="antal" placeholder="<?= $aktivPlaceholderAttr ?>" data-base-placeholder="<?= $basisPlaceholderAttr ?>">
+                <input type="number" min="1" max="99" step="1" value="1" required class="produkt-popup__input" id="produktPopupAntal" name="antal" placeholder="<?= $aktivPlaceholderAttr ?>" data-base-placeholder="<?= $basisPlaceholderAttr ?>">
 
                 <button type="submit" class="produkt-popup__submit" id="produktPopupSubmit">
                     Tilføj til kurv
                 </button>
+                <p class="produkt-popup__status" id="produktPopupStatus" role="status" aria-live="polite"></p>
             </form>
         </div>
     </div>

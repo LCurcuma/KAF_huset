@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "id": "Kafchino",
+        "titel": "Kafchino",
+        "pris": "45 kr.",
+        "unit_price": 45,
+        "billede": "img\/kaffe\/kafchino.png",
+        "tekst": "Er du til en god, cremet kop kaffe? Så er Kafchino måske lige noget for dig! Vores kafchino kombinerer den fyldige smag af espresso med blød, varm mælk og et lækkert lag mælkeskum på toppen.  Den er perfekt til en hyggelig kaffepause, en god snak med en ven eller bare et lille øjeblik, hvor du kan forkæle dig selv. Sær dig godt til rette, tag en slurk, og nyd øjeblikket.",
+        "antal": 1
+    },
+    {
+        "id": "Varm kakao",
+        "titel": "Varm kakao",
+        "pris": "49 kr.",
+        "unit_price": 49,
+        "billede": "img\/kaffe\/kakao.png",
+        "tekst": "Når du trænger til noget varmt og lækkert, er en kop varm kakao lige sagen. Nyd den bløde, søde smag, og lad varmen sprede sig. Vores varme kakao er perfekt til en hyggelig pause, en kold dag eller et lille øjebliks forkælelse. Sæt dig godt til rette, tag en slurk, og nyd lidt ekstra hygge hos KAF. ",
+        "antal": 1
+    }
+]

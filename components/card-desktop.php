@@ -6,6 +6,7 @@ $billede = htmlspecialchars($kort['billede'] ?? '', ENT_QUOTES, 'UTF-8');
 $visMaanedens = !empty($kort['maanedens_kage']) || !empty($kort['maanedens_kaffe']);
 $badgeTekst = !empty($kort['maanedens_kaffe']) ? 'Månedens<br>kaffe' : 'Månedens<br>kage';
 $kortIndex = isset($index) ? (int) $index : 0;
+$popupSource = htmlspecialchars($popupSource ?? 'default', ENT_QUOTES, 'UTF-8');
 ?>
 
 <article class="produkt-kort-desktop" data-index="<?= $kortIndex ?>">
@@ -24,5 +25,5 @@ $kortIndex = isset($index) ? (int) $index : 0;
     <h2 class="produkt-kort-desktop__title"><?= $titel ?></h2>
     <p class="produkt-kort-desktop__text"><?= $tekst ?></p>
     <span class="produkt-kort-desktop__price"><?= $pris ?></span>
-    <button type="button" class="produkt-kort-desktop__btn" data-popup-open data-index="<?= $kortIndex ?>">Mere</button>
+    <button type="button" class="produkt-kort-desktop__btn" data-popup-open data-popup-source="<?= $popupSource ?>" data-index="<?= $kortIndex ?>">Mere</button>
 </article>
