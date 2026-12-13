@@ -52,12 +52,14 @@
     </div>
 </div>
 
-    <!-- Historien bag KAF huset -->
-    <div class="om-os-intro">
-        <h2 class="om-os-intro__title">Historien bag KAF huset</h2>
-        <p class="om-os-intro__subtitle">Livet er for kort til "hvad nu hvis".</p>
-    </div>
+<!-- Historien bag KAF huset -->
+<div class="om-os-intro">
+    <h2 class="om-os-intro__title">Historien bag KAF huset</h2>
+    <p class="om-os-intro__subtitle">Livet er for kort til "hvad nu hvis".</p>
+</div>
 
+<!-- Række 1: Portræt billede + Historie -->
+<div class="om-os-row om-os-row--top">
     <!-- Portræt billede -->
     <div class="om-os-portrait">
         <div class="om-os-portrait__wrap">
@@ -78,65 +80,69 @@
             </div>
         </div>
 
-        <button type="button" class="om-os-story__btn" id="omOsStoryBtn" aria-expanded="false" aria-controls="omOsStoryMore">
+        <button type="button" class="om-os-story__btn d-lg-none" id="omOsStoryBtn" aria-expanded="false" aria-controls="omOsStoryMore">
             <span class="om-os-story__btn-text">Læs mere om min historie</span>
             <svg class="om-os-story__arrow" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M3.5 6L8 10.5L12.5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
         </button>
     </div>
-
-<!-- Billedkarrusel -->
-<div class="om-os-gallery" aria-label="Billeder fra KAF Huset">
-    <div class="om-os-gallery__frame">
-        <div class="om-os-gallery__track" id="omOsGalleryTrack">
-            <div class="om-os-gallery__slide">
-                <img src="img/om_os/butik1.png" alt="KAF Huset billede 1" class="om-os-gallery__img">
-            </div>
-            <div class="om-os-gallery__slide">
-                <img src="img/om_os/butik2.png" alt="KAF Huset billede 2" class="om-os-gallery__img">
-            </div>
-            <div class="om-os-gallery__slide">
-                <img src="img/om_os/butik3.png" alt="KAF Huset billede 3" class="om-os-gallery__img">
-            </div>
-            <div class="om-os-gallery__slide">
-                <img src="img/om_os/butik4.png" alt="KAF Huset billede 4" class="om-os-gallery__img">
-            </div>
-            <div class="om-os-gallery__slide">
-                <img src="img/om_os/butik5.png" alt="KAF Huset billede 5" class="om-os-gallery__img">
-            </div>
-            <div class="om-os-gallery__slide">
-                <img src="img/om_os/butik6.png" alt="KAF Huset billede 6" class="om-os-gallery__img">
-            </div>
-        </div>
-
-        <button type="button" class="om-os-gallery__btn om-os-gallery__btn--prev" id="omOsPrevBtn" aria-label="Forrige billede">
-            <svg width="12" height="20" viewBox="0 0 12 20" fill="none" aria-hidden="true">
-                <path d="M10 2L2 10L10 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-        </button>
-
-        <button type="button" class="om-os-gallery__btn om-os-gallery__btn--next" id="omOsNextBtn" aria-label="Næste billede">
-            <svg width="12" height="20" viewBox="0 0 12 20" fill="none" aria-hidden="true">
-                <path d="M2 2L10 10L2 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-        </button>
-    </div>
 </div>
 
-<!-- Velkomstboks -->
-<div class="om-os-welcome">
-    <div class="om-os-welcome__card">
-        <p class="om-os-welcome__text">
-            Velkommen indenfor – jeg glæder mig til at byde dig på en kop kaffe og en god snak!
-        </p>
+<!-- Række 2: Billedkarrusel + Velkomstboks -->
+<div class="om-os-row om-os-row--mid">
+    <!-- Billedkarrusel -->
+    <div class="om-os-gallery" aria-label="Billeder fra KAF Huset">
+        <div class="om-os-gallery__frame">
+            <div class="om-os-gallery__track" id="omOsGalleryTrack">
+                <div class="om-os-gallery__slide">
+                    <img src="img/om_os/butik1.png" alt="KAF Huset billede 1" class="om-os-gallery__img">
+                </div>
+                <div class="om-os-gallery__slide">
+                    <img src="img/om_os/butik2.png" alt="KAF Huset billede 2" class="om-os-gallery__img">
+                </div>
+                <div class="om-os-gallery__slide">
+                    <img src="img/om_os/butik3.png" alt="KAF Huset billede 3" class="om-os-gallery__img">
+                </div>
+                <div class="om-os-gallery__slide">
+                    <img src="img/om_os/butik4.png" alt="KAF Huset billede 4" class="om-os-gallery__img">
+                </div>
+                <div class="om-os-gallery__slide">
+                    <img src="img/om_os/butik5.png" alt="KAF Huset billede 5" class="om-os-gallery__img">
+                </div>
+                <div class="om-os-gallery__slide">
+                    <img src="img/om_os/butik6.png" alt="KAF Huset billede 6" class="om-os-gallery__img">
+                </div>
+            </div>
 
-        <div class="om-os-welcome__divider" aria-hidden="true">
-            <span class="om-os-welcome__line"></span>
-            <svg class="om-os-welcome__heart" width="24" height="22" viewBox="0 0 24 22" fill="none">
-                <path d="M12 20.2C12 20.2 2 13.8 2 6.8C2 3.9 4.3 1.6 7.1 1.6C9 1.6 10.8 2.6 12 4.2C13.2 2.6 15 1.6 16.9 1.6C19.7 1.6 22 3.9 22 6.8C22 13.8 12 20.2 12 20.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <span class="om-os-welcome__line"></span>
+            <button type="button" class="om-os-gallery__btn om-os-gallery__btn--prev" id="omOsPrevBtn" aria-label="Forrige billede">
+                <svg width="12" height="20" viewBox="0 0 12 20" fill="none" aria-hidden="true">
+                    <path d="M10 2L2 10L10 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <button type="button" class="om-os-gallery__btn om-os-gallery__btn--next" id="omOsNextBtn" aria-label="Næste billede">
+                <svg width="12" height="20" viewBox="0 0 12 20" fill="none" aria-hidden="true">
+                    <path d="M2 2L10 10L2 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Velkomstboks -->
+    <div class="om-os-welcome">
+        <div class="om-os-welcome__card">
+            <p class="om-os-welcome__text">
+                Velkommen indenfor – jeg glæder mig til at byde dig på en kop kaffe og en god snak!
+            </p>
+
+            <div class="om-os-welcome__divider" aria-hidden="true">
+                <span class="om-os-welcome__line"></span>
+                <svg class="om-os-welcome__heart" width="24" height="22" viewBox="0 0 24 22" fill="none">
+                    <path d="M12 20.2C12 20.2 2 13.8 2 6.8C2 3.9 4.3 1.6 7.1 1.6C9 1.6 10.8 2.6 12 4.2C13.2 2.6 15 1.6 16.9 1.6C19.7 1.6 22 3.9 22 6.8C22 13.8 12 20.2 12 20.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="om-os-welcome__line"></span>
+            </div>
         </div>
     </div>
 </div>
@@ -144,21 +150,23 @@
 <!-- Kontakt os -->
 <div class="om-os-contact">
     <div class="om-os-contact__inner">
-        <h2 class="om-os-contact__title">Kontakt os</h2>
-        <p class="om-os-contact__subtitle">
-            send os gerne en besked via kontaktformularen eller på claradaae@gmail.com.
-        </p>
+        <div class="om-os-contact__intro">
+            <h2 class="om-os-contact__title">Skriv til os!</h2>
+            <p class="om-os-contact__subtitle">
+                Send os gerne en besked via kontaktformularen eller på claradaae@gmail.com.
+            </p>
+        </div>
 
         <form class="om-os-contact__form" id="omOsContactForm">
             <div class="om-os-contact__row">
-                <input type="text" name="navn" class="om-os-contact__input" placeholder="Navn" aria-label="Navn" required>
-                <input type="email" name="email" class="om-os-contact__input" placeholder="Email" aria-label="Email" required>
+                <input type="text" name="navn" class="om-os-contact__input" placeholder="Dit navn" aria-label="Navn" required>
+                <input type="email" name="email" class="om-os-contact__input" placeholder="E-mail" aria-label="Email" required>
             </div>
 
-            <textarea name="besked" class="om-os-contact__textarea" placeholder="Skriv besked her" aria-label="Skriv besked her" required></textarea>
+            <textarea name="besked" class="om-os-contact__textarea" placeholder="Din besked her." aria-label="Skriv besked her" required></textarea>
 
             <div class="om-os-contact__actions">
-                <button type="submit" class="om-os-contact__btn">Send</button>
+                <button type="submit" class="om-os-contact__btn">SEND</button>
             </div>
         </form>
     </div>
