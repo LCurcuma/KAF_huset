@@ -49,6 +49,14 @@ if (file_exists($popupJsonPath)) {
     <h1>Kage</h1>
 </div>
 
+<!-- intro-kage -->
+<div class="kage-intro">
+    <p class="kage-intro__text">
+        Noget sødt til dagens hyggestund. <br>Hos KAF Huset finder du hjemmelavede cookies, bagt med kærlighed og masser af smag – perfekt til at forkæle dig selv eller en, du holder af.
+    </p>
+    <div class="kage-intro__heart" aria-hidden="true">♡</div>
+</div>
+
 <!-- Søgefelt -->
 <div class="kage-search">
     <label for="kage-search-input" class="visually-hidden">Søg efter kage</label>
