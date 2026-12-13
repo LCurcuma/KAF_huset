@@ -186,7 +186,7 @@ $grid-breakpoints: (
 	}
 
 	@include media-breakpoint-up(lg) {
-		padding: 2.75rem 1.85rem 2rem 1.85rem;
+		padding: 3.75rem 1.85rem 3.25rem 1.85rem;
 		max-width: 973px;
 
 		&__box {
@@ -203,7 +203,7 @@ $grid-breakpoints: (
 	}
 
 	@include media-breakpoint-up(xl) {
-		padding: 3rem 2.25rem 2.25rem 2.25rem;
+		padding: 4rem 2.25rem 3.5rem 2.25rem;
 		max-width: 1142px;
 
 		&__box {
@@ -220,7 +220,7 @@ $grid-breakpoints: (
 	}
 
 	@include media-breakpoint-up(xxl) {
-		padding: 3.25rem 2.65rem 2.5rem 2.65rem;
+		padding: 4.25rem 2.65rem 3.75rem 2.65rem;
 		max-width: 1325px;
 
 		&__box {
