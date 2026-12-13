@@ -92,8 +92,8 @@ if (file_exists($jsonPathKagePopup)) {
         <p class="hero_text">Et hyggeligt sted at mødes</p>
     </div>
     <div class="d-flex flex-row gap-3">
-        <div class="buy_button">Køb billet</div>
-        <div class="buy_button">Book bord</div>
+        <button type="button" class="buy_button" data-event-popup-open>Køb billet</button>
+        <button type="button" class="buy_button" data-booking-popup-open>Book bord</button>
     </div>
 </div>
 
@@ -222,14 +222,25 @@ if ($popupData) {
 unset($popupData);
 ?>
 
+<?php
+$eventPopupData = $eventsPopup[0] ?? [];
+if ($eventPopupData) {
+    include __DIR__ . '/components/event-popup.php';
+}
+unset($eventPopupData);
+include __DIR__ . '/components/booking-popup.php';
+?>
+
 <?php include __DIR__ . '/components/footer.php';?>
 
 <script>
     window.POPUP_ITEMS = <?= json_encode($eventsPopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+    window.POPUP_ITEMS_EVENTS = window.POPUP_ITEMS;
     window.POPUP_ITEMS_KAFFE = <?= json_encode($kaffePopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
     window.POPUP_ITEMS_KAGE = <?= json_encode($kagePopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
+<script src="func/home-popups.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

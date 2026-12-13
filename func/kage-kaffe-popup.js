@@ -81,6 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const rawIndex = openBtn.dataset.index ?? card?.dataset.index ?? '0';
             const index = Number.parseInt(rawIndex, 10);
             const source = openBtn.dataset.popupSource || 'default';
+            if (source === 'events') return;
             openPopup(Number.isNaN(index) ? 0 : index, source);
             return;
         }

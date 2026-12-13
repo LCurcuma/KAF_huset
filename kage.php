@@ -81,6 +81,7 @@ if (file_exists($popupJsonPath)) {
     window.POPUP_ITEMS_KAGE = window.POPUP_ITEMS;
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
+<script src="func/product-search.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

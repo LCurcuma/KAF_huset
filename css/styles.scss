@@ -163,6 +163,18 @@ $grid-breakpoints: (
 }
 //----kage-search---//
 
+.produkt-kort[hidden],
+.produkt-kort-desktop[hidden] {
+	display: none !important;
+}
+
+.search-empty {
+	margin: 0 1.75rem 1.5rem;
+	font-family: brodtekst, sans-serif;
+	font-size: 12px;
+	color: $black;
+}
+
 //----produkt-kort---//
 
 .produkt-kort {
@@ -676,6 +688,180 @@ $grid-breakpoints: (
 }
 
 //----popup kage og kaffe---//
+
+.home-popup {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 1080;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem;
+
+	&.is-open {
+		display: flex;
+	}
+
+	&__backdrop {
+		position: fixed;
+		inset: 0;
+		background: rgba(41, 16, 10, 0.48);
+	}
+
+	&__close {
+		position: absolute;
+		top: 1rem;
+		right: 1rem;
+		z-index: 2;
+		border: 0;
+		padding: 0.25rem;
+		background: transparent;
+		color: $black;
+		font-size: 1.4rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+
+	&__form {
+		display: flex;
+		flex-direction: column;
+		gap: 0.65rem;
+	}
+
+	&__input {
+		width: 100%;
+		min-width: 0;
+		min-height: 34px;
+		border: 1px solid $black;
+		border-radius: 11px;
+		padding: 0.45rem 0.9rem;
+		background: $white;
+		color: $black;
+		font-family: brodtekst, sans-serif;
+		font-size: 11px;
+
+		&::placeholder {
+			color: #9c8983;
+		}
+	}
+
+	&__submit {
+		min-width: 132px;
+		margin: 1.25rem auto 0;
+		border: 0;
+		border-radius: 10px;
+		padding: 0.55rem 1.5rem;
+		background: $black;
+		color: $background;
+		font-family: overskrift, sans-serif;
+		font-size: 12px;
+		cursor: pointer;
+	}
+}
+
+.event-popup__dialog,
+.booking-popup__dialog {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	max-width: 368px;
+	max-height: 96dvh;
+	overflow-y: auto;
+	border-radius: 20px;
+	background: $background;
+	color: $black;
+}
+
+.event-popup__image {
+	display: block;
+	height: 120px;
+	width: 120px;
+	object-position: center;
+	margin: 20px auto;
+
+	@media(min-width: 768px){
+		height: 150px;
+		width: 150px;
+	}
+}
+
+.event-popup__close {
+	color: $white;
+	filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.65));
+}
+
+.event-popup__content {
+	padding: 1.35rem 1.5rem 1.5rem;
+}
+
+.event-popup__heading {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.75rem;
+	margin-bottom: 0.85rem;
+
+	h2 {
+		margin: 0;
+		font-family: overskrift, sans-serif;
+		font-size: 16px;
+		font-weight: 400;
+	}
+
+	span {
+		flex: 0 0 auto;
+		font-family: overskrift, sans-serif;
+		font-size: 11px;
+	}
+}
+
+.event-popup__text {
+	margin-bottom: 1rem;
+	font-family: brodtekst, sans-serif;
+	font-size: 12px;
+	line-height: 1.7;
+
+	p {
+		margin: 0 0 0.75rem;
+	}
+}
+
+.booking-popup__content {
+	padding: 2.25rem 1.75rem 1.75rem;
+
+	h2 {
+		margin: 0 0 1rem;
+		font-family: overskrift, sans-serif;
+		font-size: 18px;
+	}
+
+	p {
+		margin: 0 0 2rem;
+		font-family: brodtekst, sans-serif;
+		font-size: 12px;
+		line-height: 1.8;
+	}
+}
+
+.booking-popup__close {
+	top: 1.1rem;
+	right: 1.1rem;
+}
+
+.home-popup__date-time {
+	display: grid;
+	grid-template-columns: 1fr 0.85fr;
+	gap: 0.65rem;
+}
+
+.booking-popup__dialog .home-popup__submit {
+	margin-top: 1.5rem;
+}
+
+.buy_button {
+	border: 0;
+	cursor: pointer;
+}
 
 .events-section {
 	padding: 0 0 2.5rem;
