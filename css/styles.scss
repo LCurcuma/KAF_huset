@@ -77,6 +77,51 @@ $grid-breakpoints: (
 		color: $background;
 		text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 	}
+
+	@include media-breakpoint-up(sm) {
+		h1 {
+			left: 2.5rem;
+			bottom: 4.75rem;
+			font-size: 36px;
+		}
+	}
+
+	@include media-breakpoint-up(md) {
+		h1 {
+			left: 3.5rem;
+			bottom: 5.5rem;
+			font-size: 44px;
+		}
+	}
+
+	@include media-breakpoint-up(lg) {
+		&-img {
+			height: auto;
+		}
+
+		h1 {
+			left: 4.5rem;
+			bottom: 6.25rem;
+			font-size: 52px;
+		}
+	}
+
+	@include media-breakpoint-up(xl) {
+		h1 {
+			left: 5.5rem;
+			bottom: 7rem;
+			font-size: 60px;
+		}
+	}
+
+	@include media-breakpoint-up(xxl) {
+		h1 {
+			left: 6.5rem;
+			bottom: 8rem;
+			font-size: 68px;
+		}
+	}
+
 }
 //----kage-hero---//
 
