@@ -109,6 +109,23 @@
     </div>
 </div>
 
+<!-- Velkomstboks -->
+<div class="om-os-welcome">
+    <div class="om-os-welcome__card">
+        <p class="om-os-welcome__text">
+            Velkommen indenfor – jeg glæder mig til at byde dig på en kop kaffe og en god snak!
+        </p>
+
+        <div class="om-os-welcome__divider" aria-hidden="true">
+            <span class="om-os-welcome__line"></span>
+            <svg class="om-os-welcome__heart" width="24" height="22" viewBox="0 0 24 22" fill="none">
+                <path d="M12 20.2C12 20.2 2 13.8 2 6.8C2 3.9 4.3 1.6 7.1 1.6C9 1.6 10.8 2.6 12 4.2C13.2 2.6 15 1.6 16.9 1.6C19.7 1.6 22 3.9 22 6.8C22 13.8 12 20.2 12 20.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="om-os-welcome__line"></span>
+        </div>
+    </div>
+</div>
+
 <?php include __DIR__ . '/components/footer.php';?>
 
 <script src="func/om-os.js" defer></script>

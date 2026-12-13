@@ -1246,3 +1246,63 @@ $grid-breakpoints: (
 }
 
 //----om os billedkarrusel---//
+
+//----om os velkomstboks---//
+
+.om-os-welcome {
+	padding: 0 1.25rem 2.25rem;
+	display: flex;
+	justify-content: center;
+
+	&__card {
+		width: 100%;
+		max-width: 354px;
+		min-height: 151px;
+		padding: 1.25rem 1.25rem 1rem;
+		background-color: #fff6f1;
+		border-radius: 10px;
+		box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		text-align: center;
+		color: $black;
+	}
+
+	&__text {
+		margin: 0 0 0.85rem;
+		font-family: brodtekst, sans-serif;
+		font-size: 14px;
+		font-weight: 400;
+		line-height: 25px;
+		letter-spacing: 0.1em;
+		color: $black;
+	}
+
+	&__divider {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.85rem;
+		width: 100%;
+		max-width: 240px;
+		margin: 0 auto;
+	}
+
+	&__line {
+		flex: 1;
+		height: 1.5px;
+		background-color: $black;
+		border-radius: 2px;
+	}
+
+	&__heart {
+		width: 24px;
+		height: 22px;
+		flex-shrink: 0;
+		color: $black;
+		display: block;
+	}
+}
+
+//----om os velkomstboks---//
