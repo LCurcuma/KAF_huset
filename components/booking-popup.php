@@ -22,7 +22,7 @@
                     <label class="visually-hidden" for="booking-time">Tid</label>
                     <input class="home-popup__input" id="booking-time" type="time" aria-label="Tid" required>
                 </div>
-                <button class="home-popup__submit" type="button">Book</button>
+                <button class="home-popup__submit" type="button" onclick="alert('funktion kommer snart')">Book</button>
             </form>
         </div>
     </section>

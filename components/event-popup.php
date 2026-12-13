@@ -36,7 +36,7 @@ if (!is_array($eventPopupText)) {
                 <input class="home-popup__input" id="event-phone" type="tel" placeholder="Telefon" autocomplete="tel" required>
                 <label class="visually-hidden" for="event-people">Antal personer</label>
                 <input class="home-popup__input" id="event-people" type="number" min="1" placeholder="Antal af personer" required>
-                <button class="home-popup__submit" type="button">Registrer</button>
+                <button class="home-popup__submit" type="button" onclick="alert('funktion kommer snart')">Registrer</button>
             </form>
         </div>
     </section>
