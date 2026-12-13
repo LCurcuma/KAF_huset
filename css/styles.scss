@@ -227,6 +227,116 @@ $grid-breakpoints: (
 		color: $black;
 		pointer-events: none;
 	}
+
+	@include media-breakpoint-up(sm) {
+		gap: 1.15rem;
+		padding: 1.25rem 1.3rem;
+
+		&__img-wrap {
+			width: 116px;
+			height: 116px;
+		}
+
+		&__title {
+			font-size: 14px;
+		}
+
+		&__price {
+			font-size: 13px;
+		}
+
+		&__text {
+			margin-bottom: 0.9rem;
+			font-size: 12.5px;
+		}
+
+		&__btn {
+			padding: 0.5rem 1.8rem;
+			font-size: 12.5px;
+		}
+
+		&__badge {
+			right: -11px;
+			bottom: -15px;
+			width: 98px;
+			height: 82px;
+			font-size: 11px;
+		}
+	}
+
+	@include media-breakpoint-up(md) {
+		gap: 1.35rem;
+		padding: 1.35rem 1.5rem;
+
+		&__img-wrap {
+			width: 124px;
+			height: 124px;
+		}
+
+		&__title {
+			font-size: 14.5px;
+		}
+
+		&__price {
+			font-size: 13.5px;
+		}
+
+		&__text {
+			margin-bottom: 1rem;
+			font-size: 13px;
+			line-height: 1.5;
+		}
+
+		&__btn {
+			padding: 0.52rem 2rem;
+			font-size: 13px;
+		}
+
+		&__badge {
+			right: -12px;
+			bottom: -16px;
+			width: 106px;
+			height: 88px;
+			font-size: 11px;
+		}
+	}
+
+	@include media-breakpoint-up(mg) {
+		gap: 1.5rem;
+		padding: 1.45rem 1.65rem;
+
+		&__img-wrap {
+			width: 132px;
+			height: 132px;
+		}
+
+		&__title {
+			font-size: 15px;
+		}
+
+		&__price {
+			font-size: 14px;
+		}
+
+		&__text {
+			margin-bottom: 1.05rem;
+			font-size: 13.5px;
+		}
+
+		&__btn {
+			padding: 0.55rem 2.15rem;
+			font-size: 13.5px;
+		}
+
+		&__badge {
+			right: -13px;
+			bottom: -17px;
+			width: 112px;
+			height: 94px;
+			font-size: 11.5px;
+		}
+	}
+
 }
 //----produkt-kort---//
 
@@ -236,6 +346,26 @@ $grid-breakpoints: (
 	flex-direction: column;
 	gap: 1.25rem;
 	padding: 0 1.75rem 2.5rem 1.75rem;
+
+	@include media-breakpoint-up(sm) {
+		gap: 1.35rem;
+		padding: 0 2.5rem 2.75rem 2.5rem;
+		max-width: 540px;
+		margin: 0 auto;
+	}
+
+	@include media-breakpoint-up(md) {
+		gap: 1.5rem;
+		padding: 0 3rem 3rem 3rem;
+		max-width: 680px;
+	}
+
+	@include media-breakpoint-up(mg) {
+		gap: 1.65rem;
+		padding: 0 3.5rem 3.25rem 3.5rem;
+		max-width: 760px;
+	}
+
 }
 //----kage-cards---//
 
@@ -391,6 +521,101 @@ $grid-breakpoints: (
 		line-height: 1.2;
 		cursor: pointer;
 	}
+
+	@include media-breakpoint-up(sm) {
+		&__dialog {
+			max-width: 400px;
+			padding: 2rem 1.75rem 2rem;
+		}
+
+		&__close {
+			top: 1rem;
+			right: 1rem;
+			font-size: 1.2rem;
+		}
+
+		&__img-wrap {
+			width: 132px;
+			height: 132px;
+			margin-bottom: 1.35rem;
+		}
+
+		&__title,
+		&__price {
+			font-size: 17px;
+		}
+
+		&__text {
+			font-size: 13px;
+			line-height: 25px;
+		}
+
+		&__input {
+			max-width: 245px;
+			font-size: 12px;
+			padding: 0.5rem 0.75rem;
+		}
+
+		&__submit {
+			font-size: 13px;
+			padding: 0.5rem 1.55rem;
+		}
+	}
+
+	@include media-breakpoint-up(md) {
+		&__dialog {
+			max-width: 440px;
+			padding: 2.25rem 2rem 2.25rem;
+		}
+
+		&__close {
+			top: 1.1rem;
+			right: 1.1rem;
+			font-size: 1.25rem;
+		}
+
+		&__img-wrap {
+			width: 142px;
+			height: 142px;
+			margin-bottom: 1.5rem;
+		}
+
+		&__title,
+		&__price {
+			font-size: 18px;
+		}
+
+		&__text {
+			font-size: 13.5px;
+			line-height: 26px;
+		}
+
+		&__input {
+			max-width: 265px;
+			font-size: 12.5px;
+		}
+
+		&__submit {
+			font-size: 13.5px;
+			padding: 0.55rem 1.7rem;
+		}
+	}
+
+	@include media-breakpoint-up(mg) {
+		&__dialog {
+			max-width: 460px;
+		}
+
+		&__img-wrap {
+			width: 150px;
+			height: 150px;
+		}
+
+		&__text {
+			font-size: 14px;
+		}
+	}
+
 }
 
 //----popup kage og kaffe---//
