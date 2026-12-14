@@ -37,6 +37,8 @@ if (file_exists($popupJsonPath)) {
     <link href="css/styles.css?v=<?= filemtime(__DIR__ . '/css/styles.css') ?>" rel="stylesheet" type="text/css">
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 
 <body class="body">
