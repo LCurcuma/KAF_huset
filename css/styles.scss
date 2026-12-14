@@ -122,6 +122,14 @@ $grid-breakpoints: (
 		}
 	}
 
+	@include media-breakpoint-up(xxxl) {
+		h1 {
+			left: 8.5rem;
+			bottom: 10rem;
+			font-size: 84px;
+		}
+	}
+
 }
 //----kage-hero---//
 
@@ -256,6 +264,23 @@ $grid-breakpoints: (
 			font-size: 36px;
 		}
 	}
+
+	@include media-breakpoint-up(xxxl) {
+		padding: 4.25rem 2rem 0.75rem 2rem;
+		max-width: 980px;
+
+		&__text {
+			font-size: 18px;
+			line-height: 1.7;
+		}
+
+		&__heart {
+			gap: 1.75rem;
+			margin-top: 2.15rem;
+			max-width: 600px;
+			font-size: 42px;
+		}
+	}
 }
 //----kage-intro---//
 
@@ -367,6 +392,23 @@ $grid-breakpoints: (
 
 		&__input {
 			font-size: 18px;
+		}
+	}
+	@include media-breakpoint-up(xxxl) {
+		padding: 5rem 3rem 4.25rem 3rem;
+		max-width: 1620px;
+
+		&__box {
+			padding: 1.05rem 1.75rem;
+			border-radius: 14px;
+		}
+
+		&__icon {
+			font-size: 26px;
+		}
+
+		&__input {
+			font-size: 20px;
 		}
 	}
 
@@ -1400,6 +1442,44 @@ $grid-breakpoints: (
 		}
 	}
 
+	@include media-breakpoint-up(xxxl) {
+		padding: 2.45rem 1.85rem 2.1rem 1.85rem;
+		border-radius: 12px;
+
+		&__img-wrap {
+			width: 156px;
+			height: 156px;
+			margin-bottom: 1.35rem;
+		}
+
+		&__title {
+			font-size: 18px;
+		}
+
+		&__text {
+			font-size: 15px;
+			line-height: 1.6;
+			margin-bottom: 1.35rem;
+		}
+
+		&__price {
+			font-size: 16px;
+			margin-bottom: 1.2rem;
+		}
+
+		&__btn {
+			padding: 0.6rem 2.35rem;
+			font-size: 14px;
+		}
+
+		&__badge {
+			top: -16px;
+			right: -16px;
+			width: 102px;
+			height: 102px;
+			font-size: 12px;
+		}
+	}
 }
 //----produkt-kort-desktop---//
 
@@ -1431,6 +1511,11 @@ $grid-breakpoints: (
 		padding: 0 2.5rem 3.5rem 2.5rem;
 	}
 
+	@include media-breakpoint-up(xxxl) {
+		gap: 2.25rem;
+		max-width: 1620px;
+		padding: 0 3rem 4.25rem 3rem;
+	}
 }
 //----produkt-grid---//
 
@@ -1899,6 +1984,50 @@ $grid-breakpoints: (
 			}
 		}
 
+	@include media-breakpoint-up(xxxl) {
+		height: 620px;
+
+		&__content {
+			max-width: 1560px;
+			gap: 7rem;
+			padding: 19rem 3.5rem 4rem 3.5rem;
+			font-size: 16px;
+			line-height: 1.55;
+		}
+
+		&__logo {
+			height: 66px;
+		}
+
+		&__hours {
+			width: 390px;
+			max-width: 390px;
+			padding: 1.5rem 1.9rem;
+			margin-top: 2.5rem;
+		}
+
+		&__heading {
+			font-size: 16.5px;
+		}
+
+		&__nav {
+			gap: 0.6rem;
+
+			a {
+				font-size: 16.5px;
+			}
+		}
+
+		&__social {
+			margin-top: 4rem;
+			gap: 1.35rem;
+		}
+
+		&__social-icon {
+			width: 32px;
+			height: 32px;
+		}
+	}
 }
 //----footer---//
 
@@ -2627,6 +2756,22 @@ $grid-breakpoints: (
 			line-height: 1.6;
 		}
 	}
+
+	@include media-breakpoint-up(xxxl) {
+		padding: 5.75rem 2.5rem 5.5rem;
+		max-width: 1620px;
+
+		&__title {
+			margin-bottom: 1.25rem;
+			font-size: 38px;
+			line-height: 1.4;
+		}
+
+		&__subtitle {
+			font-size: 27px;
+			line-height: 1.6;
+		}
+	}
 }
 
 //----om os intro---//
@@ -2656,6 +2801,13 @@ $grid-breakpoints: (
 		gap: 5rem;
 		max-width: 1320px;
 		padding: 0 2rem 7.5rem;
+	}
+
+	@include media-breakpoint-up(xxxl) {
+		grid-template-columns: 460px minmax(0, 1fr);
+		gap: 6.5rem;
+		max-width: 1620px;
+		padding: 0 2.5rem 9rem;
 	}
 }
 
@@ -2734,6 +2886,13 @@ $grid-breakpoints: (
 			height: 350px;
 		}
 	}
+
+	@include media-breakpoint-up(xxxl) {
+		&__wrap {
+			width: 405px;
+			height: 405px;
+		}
+	}
 }
 
 //----om os portræt---//
@@ -2762,6 +2921,10 @@ $grid-breakpoints: (
 	&__more {
 		display: none;
 		margin-top: 1.25rem;
+	}
+
+	&__period {
+		display: none;
 	}
 
 
@@ -2808,25 +2971,6 @@ $grid-breakpoints: (
 		color: $background;
 		transition: transform 0.25s ease;
 	}
-
-	&.is-open {
-		.om-os-story__dots {
-			display: none;
-		}
-
-		.om-os-story__more {
-			display: block;
-		}
-
-		.om-os-story__arrow {
-			transform: rotate(180deg);
-		}
-	}
-
-
-&__period {
-	display: none;
-}
 
 &.is-open {
 	.om-os-story__dots {
@@ -2939,7 +3083,23 @@ $grid-breakpoints: (
 			line-height: 29px;
 		}
 	}
+
+	@include media-breakpoint-up(xxxl) {
+		&__text {
+			font-size: 18px;
+			line-height: 32px;
+
+			p {
+				margin-bottom: 1.25rem;
+			}
+		}
+
+		&__more {
+			margin-top: 1.25rem;
+		}
+	}
 }
+
 //----om os fold-ud historie---//
 
 //----om os billedkarrusel---//
@@ -3058,6 +3218,31 @@ $grid-breakpoints: (
 		&__frame {
 			width: 400px;
 			height: 470px;
+		}
+	}
+
+	@include media-breakpoint-up(xxxl) {
+		&__frame {
+			width: 460px;
+			height: 540px;
+			border-radius: 12px;
+		}
+
+		&__img {
+			border-radius: 12px;
+		}
+
+		&__btn {
+			width: 44px;
+			height: 56px;
+
+			&--prev {
+				left: 0.6rem;
+			}
+
+			&--next {
+				right: 0.6rem;
+			}
 		}
 	}
 }
@@ -3228,6 +3413,30 @@ $grid-breakpoints: (
 
 		&__divider {
 			max-width: 420px;
+		}
+	}
+
+	@include media-breakpoint-up(xxxl) {
+		&__card {
+			min-height: 260px;
+			padding: 3.25rem 4.25rem 3rem;
+			border-radius: 12px;
+		}
+
+		&__text {
+			margin-bottom: 1.35rem;
+			font-size: 20px;
+			line-height: 36px;
+		}
+
+		&__divider {
+			max-width: 480px;
+			gap: 1.2rem;
+		}
+
+		&__heart {
+			width: 28px;
+			height: 26px;
 		}
 	}
 }
@@ -3566,6 +3775,57 @@ $grid-breakpoints: (
 			font-size: 14.5px;
 		}
 	}
+
+	@include media-breakpoint-up(xxxl) {
+		padding: 1.5rem 2.5rem 9rem;
+
+		&__inner {
+			grid-template-columns: 350px minmax(0, 1fr);
+			gap: 6.5rem;
+			max-width: 1620px;
+		}
+
+		&__title {
+			font-size: 27px;
+		}
+
+		&__subtitle {
+			font-size: 18px;
+			line-height: 30px;
+		}
+
+		&__row {
+			gap: 1.5rem;
+		}
+
+		&__form {
+			gap: 1.35rem;
+		}
+
+		&__input,
+		&__textarea {
+			font-size: 17px;
+			border-radius: 12px;
+		}
+
+		&__input {
+			height: 54px;
+			padding: 0 1rem;
+		}
+
+		&__textarea {
+			min-height: 215px;
+			padding: 0.9rem 1rem;
+			line-height: 24px;
+		}
+
+		&__btn {
+			min-width: 132px;
+			height: 46px;
+			padding: 0 1.65rem;
+			font-size: 16px;
+		}
+	}
 }
 
 //----om os kontakt pop-up---//
@@ -3667,6 +3927,106 @@ $grid-breakpoints: (
 
 		&__text {
 			font-size: 13.5px;
+		}
+	}
+
+	@include media-breakpoint-up(lg) {
+		&__box {
+			max-width: 440px;
+			padding: 2.5rem 2.25rem 2.25rem;
+		}
+
+		&__title {
+			font-size: 17px;
+		}
+
+		&__text {
+			margin-bottom: 1.4rem;
+			font-size: 14px;
+			line-height: 24px;
+		}
+
+		&__close {
+			min-width: 112px;
+			height: 36px;
+			font-size: 13px;
+			box-shadow: 0 6px 14px rgba(41, 16, 10, 0.28);
+
+			&:hover {
+				box-shadow: 0 8px 18px rgba(41, 16, 10, 0.34);
+			}
+		}
+	}
+
+	@include media-breakpoint-up(xl) {
+		&__box {
+			max-width: 480px;
+			padding: 2.75rem 2.5rem 2.5rem;
+		}
+
+		&__title {
+			font-size: 18px;
+		}
+
+		&__text {
+			margin-bottom: 1.5rem;
+			font-size: 15px;
+			line-height: 25px;
+		}
+
+		&__close {
+			min-width: 120px;
+			height: 38px;
+			font-size: 14px;
+		}
+	}
+
+	@include media-breakpoint-up(xxl) {
+		&__box {
+			max-width: 520px;
+			padding: 3rem 2.75rem 2.75rem;
+		}
+
+		&__title {
+			font-size: 19px;
+		}
+
+		&__text {
+			margin-bottom: 1.65rem;
+			font-size: 16px;
+			line-height: 27px;
+		}
+
+		&__close {
+			min-width: 128px;
+			height: 40px;
+			font-size: 14.5px;
+		}
+	}
+
+	@include media-breakpoint-up(xxxl) {
+		&__box {
+			max-width: 600px;
+			padding: 3.5rem 3.25rem 3.25rem;
+			border-radius: 12px;
+		}
+
+		&__title {
+			margin-bottom: 0.85rem;
+			font-size: 22px;
+		}
+
+		&__text {
+			margin-bottom: 1.9rem;
+			font-size: 18px;
+			line-height: 30px;
+		}
+
+		&__close {
+			min-width: 144px;
+			height: 46px;
+			padding: 0 1.75rem;
+			font-size: 16px;
 		}
 	}
 }
