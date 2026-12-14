@@ -8,5 +8,15 @@
         "billede": "img\/kaffe\/kafchino.png",
         "tekst": "Er du til en god, cremet kop kaffe? Så er Kafchino måske lige noget for dig! Vores kafchino kombinerer den fyldige smag af espresso med blød, varm mælk og et lækkert lag mælkeskum på toppen.  Den er perfekt til en hyggelig kaffepause, en god snak med en ven eller bare et lille øjeblik, hvor du kan forkæle dig selv. Sær dig godt til rette, tag en slurk, og nyd øjeblikket.",
         "antal": 1
+    },
+    {
+        "id": "kaffe:Iskaffe",
+        "source": "kaffe",
+        "titel": "Iskaffe",
+        "pris": "45 kr.",
+        "unit_price": 45,
+        "billede": "img\/kaffe\/iskaffe.png",
+        "tekst": "Kold og forfriskende kaffe med espresso, mælk og isterninger – perfekt til en varm dag... Vores iskaffe er en dejlig kombination af fyldig kaffesmag og blød, cremet mælk. Den er perfekt, når solen skinner, eller når du bare trænger til noget lækkert og forfriskende. Tag en slurk, nyd den kolde kaffe, og lad sommerstemningen flytte med ind hos KAF.",
+        "antal": 1
     }
 ]
