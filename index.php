@@ -216,6 +216,31 @@ if (file_exists($jsonPathKagePopup)) {
 </section>
 
 <?php
+$anmeldelser = [
+    ['titel' => 'Et virkelig hyggeligt sted!', 'tekst' => 'Jeg elsker stemningen hos KAF. Det er altid rart at komme ind, nyde en god kop kaffe og slappe lidt af.', 'navn' => 'Emma'],
+    ['titel' => 'Den bedste kaffe i byen', 'tekst' => 'Altid god kaffe, lækre kager og et smilende personale. Jeg glæder mig allerede til mit næste besøg.', 'navn' => 'Sofie'],
+    ['titel' => 'Et skønt sted at mødes', 'tekst' => 'Vi havde en rigtig dejlig eftermiddag hos KAF. Her er hyggeligt, roligt og plads til gode samtaler.', 'navn' => 'Maja'],
+    ['titel' => 'Varm anbefaling herfra', 'tekst' => 'Både kaffen og kagen var virkelig god. Man føler sig velkommen fra det øjeblik, man træder ind.', 'navn' => 'Laura'],
+    ['titel' => 'Min nye yndlingscafé', 'tekst' => 'Dejlig atmosfære og lækker kaffe. KAF er blevet mit faste sted, når jeg trænger til en lille pause.', 'navn' => 'Freja'],
+];
+?>
+<section class="events-section mx-lg-5 reviews-section" aria-labelledby="reviews-title">
+    <div class="reviews-section__heading">
+        <h2 id="reviews-title">Kundeanmeldelser</h2>
+        <p>Hvad siger vores gæster?</p>
+    </div>
+    <div class="reviews-carousel" data-reviews-carousel aria-label="Kundeanmeldelser">
+        <div class="reviews-carousel__track">
+            <?php foreach ($anmeldelser as $anmeldelse): ?>
+                <div class="reviews-carousel__slide">
+                    <?php include __DIR__ . '/components/anmeldelse.php'; ?>
+                </div>
+            <?php endforeach; ?>
+        </div>
+        <div class="reviews-carousel__indicators" aria-label="Vælg anmeldelse"></div>
+    </div>
+</section>
+<?php
 $popupData = $eventsPopup[0] ?? $kaffePopup[0] ?? $kagePopup[0] ?? [];
 if ($popupData) {
     include __DIR__ . '/components/popup.php';
@@ -232,8 +257,43 @@ unset($eventPopupData);
 include __DIR__ . '/components/booking-popup.php';
 ?>
 
-<?php include __DIR__ . '/components/footer.php';?>
+<!-- Kontakt os -->
+<div class="om-os-contact">
+    <div class="om-os-contact__inner">
+        <div class="om-os-contact__intro">
+            <h2 class="om-os-contact__title">Skriv til os!</h2>
+            <p class="om-os-contact__subtitle">
+                Send os gerne en besked via kontaktformularen eller på claradaae@gmail.com.
+            </p>
+        </div>
 
+        <form class="om-os-contact__form" id="omOsContactForm">
+            <div class="om-os-contact__row">
+                <input type="text" name="navn" class="om-os-contact__input" placeholder="Dit navn" aria-label="Navn" required>
+                <input type="email" name="email" class="om-os-contact__input" placeholder="E-mail" aria-label="Email" required>
+            </div>
+
+            <textarea name="besked" class="om-os-contact__textarea" placeholder="Din besked her." aria-label="Skriv besked her" required></textarea>
+
+            <div class="om-os-contact__actions">
+                <button type="submit" class="om-os-contact__btn">SEND</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Pop-up ved afsendt besked -->
+<div class="om-os-popup" id="omOsContactPopup" role="dialog" aria-modal="true" aria-labelledby="omOsPopupTitle" hidden>
+    <div class="om-os-popup__box">
+        <h3 class="om-os-popup__title" id="omOsPopupTitle">Tak for din besked!</h3>
+        <p class="om-os-popup__text">
+            Din besked er sendt med succes. Jeg vender tilbage til dig hurtigst muligt.
+        </p>
+        <button type="button" class="om-os-popup__close" id="omOsPopupCloseBtn">Luk</button>
+    </div>
+</div>
+
+<?php include __DIR__ . '/components/footer.php';?>
 <script>
     window.POPUP_ITEMS = <?= json_encode($eventsPopup, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
     window.POPUP_ITEMS_EVENTS = window.POPUP_ITEMS;
@@ -242,6 +302,9 @@ include __DIR__ . '/components/booking-popup.php';
 </script>
 <script src="func/kage-kaffe-popup.js"></script>
 <script src="func/home-popups.js"></script>
+<script src="func/reviews-carousel.js" defer></script>
+
+<script src="func/om-os.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

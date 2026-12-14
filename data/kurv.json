@@ -1,1 +1,12 @@
-[]
+[
+    {
+        "id": "kaffe:Kafchino",
+        "source": "kaffe",
+        "titel": "Kafchino",
+        "pris": "45 kr.",
+        "unit_price": 45,
+        "billede": "img\/kaffe\/kafchino.png",
+        "tekst": "Er du til en god, cremet kop kaffe? Så er Kafchino måske lige noget for dig! Vores kafchino kombinerer den fyldige smag af espresso med blød, varm mælk og et lækkert lag mælkeskum på toppen.  Den er perfekt til en hyggelig kaffepause, en god snak med en ven eller bare et lille øjeblik, hvor du kan forkæle dig selv. Sær dig godt til rette, tag en slurk, og nyd øjeblikket.",
+        "antal": 1
+    }
+]
