@@ -1,6 +1,9 @@
+<!--popup til book bord-->
 <div class="home-popup" id="bookingPopup" role="dialog" aria-modal="true" aria-labelledby="bookingPopupTitle" aria-hidden="true">
+    <!--hvis trykke på data-home-popup-close, så popup lukkes-->
     <div class="home-popup__backdrop" data-home-popup-close></div>
     <section class="booking-popup__dialog">
+        <!--Luk knap-->
         <button type="button" class="home-popup__close booking-popup__close" data-home-popup-close aria-label="Luk bordbestilling">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
         </button>

@@ -188,7 +188,8 @@
 <?php include __DIR__ . '/components/footer.php';?>
 
 <script src="func/om-os.js" defer></script>
-
+<script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true })</script>
 </body>
 </html>
